@@ -1,0 +1,610 @@
+/* ============================================================
+   Polaris Token Atlas - "star chart / observatory" visual system
+   ============================================================ */
+
+:root {
+  /* Deep-space ink palette (chrome only - token swatches carry the color) */
+  --ink-950: #05070e;
+  --ink-900: #080b16;
+  --ink-850: #0b101f;
+  --ink-800: #0f1525;
+  --ink-700: #161d33;
+  --hairline: rgba(150, 174, 224, 0.14);
+  --hairline-strong: rgba(160, 184, 236, 0.28);
+
+  /* Text */
+  --text-hi: #eaf0fb;
+  --text-mid: #9aabca;
+  --text-lo: #61708e;
+
+  /* Starlight accent */
+  --starlight: #cfe0ff;
+  --accent: #7ea6ff;
+  --accent-dim: rgba(126, 166, 255, 0.16);
+  --accent-glow: rgba(126, 166, 255, 0.55);
+
+  /* Role hues (cold, restrained - used only for hub tinting) */
+  --hue-bg: #6f8bd6;
+  --hue-text: #7fd6b0;
+  --hue-border: #d6b07f;
+  --hue-icon: #b08fe0;
+  --hue-default: #8fa3c8;
+
+  --panel-blur: 18px;
+  --radius-card: 12px;
+  --radius-sm: 8px;
+
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, monospace;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-mono);
+  color: var(--text-hi);
+  background-color: var(--ink-950);
+  /* Layered nebula: two faint radial glows over deep ink */
+  background-image:
+    radial-gradient(
+      120% 90% at 12% -10%,
+      rgba(70, 96, 168, 0.22),
+      transparent 55%
+    ),
+    radial-gradient(
+      90% 80% at 92% 110%,
+      rgba(120, 90, 170, 0.18),
+      transparent 55%
+    ),
+    radial-gradient(60% 60% at 50% 50%, rgba(20, 28, 52, 0.6), transparent 70%);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Fine grain overlay for atmosphere */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.app-shell {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ---------- Masthead ---------- */
+.masthead {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 6;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 26px;
+  pointer-events: none;
+}
+
+.masthead__brand {
+  pointer-events: auto;
+}
+
+.masthead__kicker {
+  font-size: 10.5px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--text-lo);
+  margin: 0 0 4px 2px;
+}
+
+.masthead__title {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--text-hi);
+}
+
+.masthead__title em {
+  font-style: italic;
+  color: var(--starlight);
+}
+
+.masthead__meta {
+  margin: 8px 0 0 2px;
+  font-size: 11px;
+  color: var(--text-mid);
+  letter-spacing: 0.02em;
+}
+
+.masthead__meta b {
+  color: var(--text-hi);
+  font-weight: 600;
+}
+
+/* ---------- Toolbar (search + toggle) ---------- */
+.toolbar {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search__input {
+  width: 230px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--text-hi);
+  background: rgba(10, 15, 28, 0.7);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  padding: 9px 34px 9px 32px;
+  outline: none;
+  backdrop-filter: blur(var(--panel-blur));
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    width 0.25s ease;
+}
+
+.search__input::placeholder {
+  color: var(--text-lo);
+}
+
+.search__input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+  width: 280px;
+}
+
+.search__icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-lo);
+  pointer-events: none;
+}
+
+.search__count {
+  position: absolute;
+  right: 12px;
+  font-size: 10px;
+  color: var(--accent);
+}
+
+.seg-toggle {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--hairline);
+  background: rgba(10, 15, 28, 0.7);
+  backdrop-filter: blur(var(--panel-blur));
+}
+
+.seg-toggle__btn {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  background: transparent;
+  border: none;
+  padding: 6px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.seg-toggle__btn[data-active="true"] {
+  color: var(--ink-950);
+  background: var(--starlight);
+}
+
+/* ---------- React Flow surface ---------- */
+.react-flow {
+  background: transparent;
+}
+
+.react-flow__renderer {
+  cursor: crosshair;
+}
+
+.react-flow__pane {
+  cursor: grab;
+}
+
+.react-flow__pane.dragging {
+  cursor: grabbing;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__handle {
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  min-width: 0;
+  min-height: 0;
+  border: none;
+  background: transparent;
+}
+
+/* ---------- Edges (constellation lines) ---------- */
+.react-flow__edge-path {
+  stroke: rgba(150, 174, 224, 0.22);
+  stroke-width: 1.1;
+  transition:
+    stroke 0.25s ease,
+    stroke-width 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.react-flow__edge.is-dimmed .react-flow__edge-path {
+  stroke: rgba(150, 174, 224, 0.06);
+}
+
+.react-flow__edge.is-lit .react-flow__edge-path {
+  stroke: var(--accent-glow);
+  stroke-width: 1.8;
+  filter: drop-shadow(0 0 4px var(--accent-glow));
+}
+
+/* ---------- Generic node card ---------- */
+.node {
+  font-family: var(--font-mono);
+  user-select: none;
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    filter 0.25s ease;
+}
+
+.node.is-dimmed {
+  opacity: 0.28;
+  filter: saturate(0.6);
+}
+
+/* Root */
+.node-root {
+  width: 230px;
+  height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 22px;
+  border-radius: 16px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgba(126, 166, 255, 0.2), transparent 60%),
+    rgba(9, 13, 24, 0.86);
+  border: 1px solid var(--hairline-strong);
+  box-shadow:
+    0 0 0 1px rgba(126, 166, 255, 0.08),
+    0 18px 50px rgba(0, 0, 0, 0.55),
+    inset 0 0 40px rgba(126, 166, 255, 0.06);
+}
+
+.node-root__star {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--starlight);
+  box-shadow:
+    0 0 12px 2px var(--accent-glow),
+    0 0 28px 6px rgba(126, 166, 255, 0.4);
+}
+
+.node-root__label {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 1;
+  text-align: left;
+  color: var(--text-hi);
+}
+
+.node-root__sub {
+  font-size: 10px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--text-lo);
+}
+
+/* Role + family hubs */
+.node-hub {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 15px;
+  border-radius: var(--radius-card);
+  background: rgba(12, 17, 31, 0.82);
+  border: 1px solid var(--hairline);
+  backdrop-filter: blur(var(--panel-blur));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.node-role {
+  width: 196px;
+  height: 64px;
+}
+
+.node-family {
+  width: 168px;
+  height: 52px;
+}
+
+.node-hub:hover {
+  border-color: var(--hairline-strong);
+}
+
+.node-hub.is-selected-branch {
+  border-color: var(--accent);
+  box-shadow:
+    0 0 0 1px var(--accent-dim),
+    0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.node-hub__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+  box-shadow: 0 0 10px 1px currentColor;
+}
+
+.node-hub__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.node-role .node-hub__label {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--text-hi);
+}
+
+.node-family .node-hub__label {
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  color: var(--text-hi);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.node-hub__count {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--text-lo);
+}
+
+.node-hub__chevron {
+  margin-left: auto;
+  color: var(--text-lo);
+  flex: none;
+  transition: transform 0.25s ease;
+}
+
+.node-hub.is-collapsed .node-hub__chevron {
+  transform: rotate(-90deg);
+}
+
+.node-hub__collapsed-pill {
+  margin-left: auto;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  background: var(--accent-dim);
+  border-radius: 999px;
+  padding: 2px 7px;
+  flex: none;
+}
+
+/* Token leaf - "spectral readout" card */
+.node-token {
+  position: relative;
+  width: 232px;
+  height: 118px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px 13px;
+  border-radius: var(--radius-card);
+  background: rgba(11, 16, 30, 0.9);
+  border: 1px solid var(--hairline);
+  backdrop-filter: blur(var(--panel-blur));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.node-token:hover {
+  border-color: var(--hairline-strong);
+  transform: translateY(-1px);
+}
+
+.node-token.is-selected {
+  border-color: var(--starlight);
+  box-shadow:
+    0 0 0 1px var(--accent-glow),
+    0 0 22px var(--accent-dim),
+    0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+.node-token__name {
+  font-size: 11px;
+  line-height: 1.34;
+  letter-spacing: 0.01em;
+  color: var(--text-hi);
+  /* Show the full token name: wrap to up to two lines instead of clipping,
+     and never let the flex column compress it. */
+  flex: none;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  min-height: calc(2 * 1.34em);
+}
+
+.node-token__name .dim {
+  color: var(--text-lo);
+}
+
+.node-token__swatches {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+  flex: none;
+}
+
+.swatch {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  /* checkerboard shows through alpha */
+  background-image:
+    linear-gradient(45deg, #2a2f3d 25%, transparent 25%),
+    linear-gradient(-45deg, #2a2f3d 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #2a2f3d 75%),
+    linear-gradient(-45deg, transparent 75%, #2a2f3d 75%);
+  background-size: 10px 10px;
+  background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+}
+
+.swatch__fill {
+  position: absolute;
+  inset: 0;
+}
+
+.swatch__tag {
+  position: absolute;
+  left: 6px;
+  bottom: 5px;
+  font-size: 8.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: rgba(5, 7, 14, 0.66);
+  color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(3px);
+}
+
+.node-token__hex {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 9.5px;
+  color: var(--text-mid);
+  flex: none;
+}
+
+.node-token__hex span {
+  letter-spacing: 0.02em;
+}
+
+.node-token__delta {
+  position: absolute;
+  top: 10px;
+  right: 11px;
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* ---------- React Flow controls + minimap ---------- */
+.react-flow__controls {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--hairline-strong);
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.react-flow__controls-button {
+  background: #ffffff;
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  color: #000000;
+  width: 30px;
+  height: 30px;
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none;
+}
+
+.react-flow__controls-button:hover {
+  background: #e8eefc;
+  color: #000000;
+}
+
+.react-flow__controls-button svg {
+  fill: #000000;
+}
+
+/* ---------- Empty / loading ---------- */
+.canvas-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--text-lo);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  z-index: 2;
+}

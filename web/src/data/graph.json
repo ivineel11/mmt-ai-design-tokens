@@ -1,0 +1,7183 @@
+{
+  "meta": {
+    "source": "@shopify/polaris-tokens",
+    "version": "9.4.2",
+    "generatedAt": "2026-06-04T08:40:32.663Z",
+    "tokenCount": 224,
+    "roleCount": 13,
+    "familyCount": 62,
+    "darkOverrides": 39
+  },
+  "nodes": [
+    {
+      "id": "root",
+      "kind": "root",
+      "label": "Prism Colors",
+      "parentId": null,
+      "depth": 0,
+      "childCount": 224
+    },
+    {
+      "id": "role:avatar",
+      "kind": "role",
+      "label": "Avatar",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 16,
+      "role": "avatar"
+    },
+    {
+      "id": "family:avatar/fill",
+      "kind": "family",
+      "label": "Fill",
+      "parentId": "role:avatar",
+      "depth": 2,
+      "childCount": 16,
+      "role": "avatar",
+      "family": "fill"
+    },
+    {
+      "id": "token:color-avatar-bg-fill",
+      "kind": "token",
+      "label": "avatar-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-bg-fill",
+      "tokenName": "color-avatar-bg-fill",
+      "light": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-five-bg-fill",
+      "kind": "token",
+      "label": "avatar-five-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-five-bg-fill",
+      "tokenName": "color-avatar-five-bg-fill",
+      "light": {
+        "rgba": "rgba(253, 75, 146, 1)",
+        "hex": "#fd4b92",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(253, 75, 146, 1)",
+        "hex": "#fd4b92",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-five-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-five-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-five-text-on-bg-fill",
+      "tokenName": "color-avatar-five-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(255, 246, 248, 1)",
+        "hex": "#fff6f8",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 246, 248, 1)",
+        "hex": "#fff6f8",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-four-bg-fill",
+      "kind": "token",
+      "label": "avatar-four-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-four-bg-fill",
+      "tokenName": "color-avatar-four-bg-fill",
+      "light": {
+        "rgba": "rgba(81, 192, 255, 1)",
+        "hex": "#51c0ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(81, 192, 255, 1)",
+        "hex": "#51c0ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-four-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-four-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-four-text-on-bg-fill",
+      "tokenName": "color-avatar-four-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(0, 33, 51, 1)",
+        "hex": "#002133",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 33, 51, 1)",
+        "hex": "#002133",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-one-bg-fill",
+      "kind": "token",
+      "label": "avatar-one-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-one-bg-fill",
+      "tokenName": "color-avatar-one-bg-fill",
+      "light": {
+        "rgba": "rgba(197, 48, 197, 1)",
+        "hex": "#c530c5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(197, 48, 197, 1)",
+        "hex": "#c530c5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-one-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-one-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-one-text-on-bg-fill",
+      "tokenName": "color-avatar-one-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(253, 239, 253, 1)",
+        "hex": "#fdeffd",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(253, 239, 253, 1)",
+        "hex": "#fdeffd",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-seven-bg-fill",
+      "kind": "token",
+      "label": "avatar-seven-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-seven-bg-fill",
+      "tokenName": "color-avatar-seven-bg-fill",
+      "light": {
+        "rgba": "rgba(148, 116, 255, 1)",
+        "hex": "#9474ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(148, 116, 255, 1)",
+        "hex": "#9474ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-seven-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-seven-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-seven-text-on-bg-fill",
+      "tokenName": "color-avatar-seven-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(248, 247, 255, 1)",
+        "hex": "#f8f7ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(248, 247, 255, 1)",
+        "hex": "#f8f7ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-six-bg-fill",
+      "kind": "token",
+      "label": "avatar-six-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-six-bg-fill",
+      "tokenName": "color-avatar-six-bg-fill",
+      "light": {
+        "rgba": "rgba(37, 232, 43, 1)",
+        "hex": "#25e82b",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(37, 232, 43, 1)",
+        "hex": "#25e82b",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-six-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-six-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-six-text-on-bg-fill",
+      "tokenName": "color-avatar-six-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(3, 61, 5, 1)",
+        "hex": "#033d05",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(3, 61, 5, 1)",
+        "hex": "#033d05",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-text-on-bg-fill",
+      "tokenName": "color-avatar-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-three-bg-fill",
+      "kind": "token",
+      "label": "avatar-three-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-three-bg-fill",
+      "tokenName": "color-avatar-three-bg-fill",
+      "light": {
+        "rgba": "rgba(44, 224, 212, 1)",
+        "hex": "#2ce0d4",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(44, 224, 212, 1)",
+        "hex": "#2ce0d4",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-three-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-three-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-three-text-on-bg-fill",
+      "tokenName": "color-avatar-three-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(3, 60, 57, 1)",
+        "hex": "#033c39",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(3, 60, 57, 1)",
+        "hex": "#033c39",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-two-bg-fill",
+      "kind": "token",
+      "label": "avatar-two-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-two-bg-fill",
+      "tokenName": "color-avatar-two-bg-fill",
+      "light": {
+        "rgba": "rgba(82, 244, 144, 1)",
+        "hex": "#52f490",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(82, 244, 144, 1)",
+        "hex": "#52f490",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-avatar-two-text-on-bg-fill",
+      "kind": "token",
+      "label": "avatar-two-text-on-bg-fill",
+      "parentId": "family:avatar/fill",
+      "depth": 3,
+      "role": "avatar",
+      "family": "fill",
+      "cssVar": "--p-color-avatar-two-text-on-bg-fill",
+      "tokenName": "color-avatar-two-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(1, 75, 64, 1)",
+        "hex": "#014b40",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(1, 75, 64, 1)",
+        "hex": "#014b40",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:backdrop",
+      "kind": "role",
+      "label": "Backdrop",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 1,
+      "role": "backdrop"
+    },
+    {
+      "id": "family:backdrop/base",
+      "kind": "family",
+      "label": "Backdrop",
+      "parentId": "role:backdrop",
+      "depth": 2,
+      "childCount": 1,
+      "role": "backdrop",
+      "family": "base"
+    },
+    {
+      "id": "token:color-backdrop-bg",
+      "kind": "token",
+      "label": "backdrop-bg",
+      "parentId": "family:backdrop/base",
+      "depth": 3,
+      "role": "backdrop",
+      "family": "base",
+      "cssVar": "--p-color-backdrop-bg",
+      "tokenName": "color-backdrop-bg",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.71)",
+        "hex": "#000000",
+        "alpha": 0.71
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.71)",
+        "hex": "#000000",
+        "alpha": 0.71
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:bg",
+      "kind": "role",
+      "label": "Bg",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 96,
+      "role": "bg"
+    },
+    {
+      "id": "family:bg/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 1,
+      "role": "bg",
+      "family": "base"
+    },
+    {
+      "id": "token:color-bg",
+      "kind": "token",
+      "label": "bg",
+      "parentId": "family:bg/base",
+      "depth": 3,
+      "role": "bg",
+      "family": "base",
+      "cssVar": "--p-color-bg",
+      "tokenName": "color-bg",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "family:bg/surface",
+      "kind": "family",
+      "label": "Surface",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 12,
+      "role": "bg",
+      "family": "surface"
+    },
+    {
+      "id": "token:color-bg-surface",
+      "kind": "token",
+      "label": "bg-surface",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface",
+      "tokenName": "color-bg-surface",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-active",
+      "kind": "token",
+      "label": "bg-surface-active",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-active",
+      "tokenName": "color-bg-surface-active",
+      "light": {
+        "rgba": "rgba(243, 243, 243, 1)",
+        "hex": "#f3f3f3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-disabled",
+      "kind": "token",
+      "label": "bg-surface-disabled",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-disabled",
+      "tokenName": "color-bg-surface-disabled",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.05)",
+        "hex": "#000000",
+        "alpha": 0.05
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.05)",
+        "hex": "#000000",
+        "alpha": 0.05
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-hover",
+      "kind": "token",
+      "label": "bg-surface-hover",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-hover",
+      "tokenName": "color-bg-surface-hover",
+      "light": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-secondary",
+      "kind": "token",
+      "label": "bg-surface-secondary",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-secondary",
+      "tokenName": "color-bg-surface-secondary",
+      "light": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-secondary-active",
+      "kind": "token",
+      "label": "bg-surface-secondary-active",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-secondary-active",
+      "tokenName": "color-bg-surface-secondary-active",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.14)",
+        "hex": "#ffffff",
+        "alpha": 0.14
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-secondary-hover",
+      "kind": "token",
+      "label": "bg-surface-secondary-hover",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-secondary-hover",
+      "tokenName": "color-bg-surface-secondary-hover",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.06)",
+        "hex": "#ffffff",
+        "alpha": 0.06
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-secondary-selected",
+      "kind": "token",
+      "label": "bg-surface-secondary-selected",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-secondary-selected",
+      "tokenName": "color-bg-surface-secondary-selected",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-selected",
+      "kind": "token",
+      "label": "bg-surface-selected",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-selected",
+      "tokenName": "color-bg-surface-selected",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-tertiary",
+      "kind": "token",
+      "label": "bg-surface-tertiary",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-tertiary",
+      "tokenName": "color-bg-surface-tertiary",
+      "light": {
+        "rgba": "rgba(243, 243, 243, 1)",
+        "hex": "#f3f3f3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.08)",
+        "hex": "#ffffff",
+        "alpha": 0.08
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-tertiary-active",
+      "kind": "token",
+      "label": "bg-surface-tertiary-active",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-tertiary-active",
+      "tokenName": "color-bg-surface-tertiary-active",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-tertiary-hover",
+      "kind": "token",
+      "label": "bg-surface-tertiary-hover",
+      "parentId": "family:bg/surface",
+      "depth": 3,
+      "role": "bg",
+      "family": "surface",
+      "cssVar": "--p-color-bg-surface-tertiary-hover",
+      "tokenName": "color-bg-surface-tertiary-hover",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/fill",
+      "kind": "family",
+      "label": "Fill",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 12,
+      "role": "bg",
+      "family": "fill"
+    },
+    {
+      "id": "token:color-bg-fill",
+      "kind": "token",
+      "label": "bg-fill",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill",
+      "tokenName": "color-bg-fill",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-active",
+      "kind": "token",
+      "label": "bg-fill-active",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-active",
+      "tokenName": "color-bg-fill-active",
+      "light": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-disabled",
+      "kind": "token",
+      "label": "bg-fill-disabled",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-disabled",
+      "tokenName": "color-bg-fill-disabled",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.05)",
+        "hex": "#000000",
+        "alpha": 0.05
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.05)",
+        "hex": "#ffffff",
+        "alpha": 0.05
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-hover",
+      "kind": "token",
+      "label": "bg-fill-hover",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-hover",
+      "tokenName": "color-bg-fill-hover",
+      "light": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.05)",
+        "hex": "#ffffff",
+        "alpha": 0.05
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-secondary",
+      "kind": "token",
+      "label": "bg-fill-secondary",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-secondary",
+      "tokenName": "color-bg-fill-secondary",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.08)",
+        "hex": "#ffffff",
+        "alpha": 0.08
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-secondary-active",
+      "kind": "token",
+      "label": "bg-fill-secondary-active",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-secondary-active",
+      "tokenName": "color-bg-fill-secondary-active",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-secondary-hover",
+      "kind": "token",
+      "label": "bg-fill-secondary-hover",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-secondary-hover",
+      "tokenName": "color-bg-fill-secondary-hover",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.11)",
+        "hex": "#ffffff",
+        "alpha": 0.11
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-secondary-selected",
+      "kind": "token",
+      "label": "bg-fill-secondary-selected",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-secondary-selected",
+      "tokenName": "color-bg-fill-secondary-selected",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.17)",
+        "hex": "#ffffff",
+        "alpha": 0.17
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-selected",
+      "kind": "token",
+      "label": "bg-fill-selected",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-selected",
+      "tokenName": "color-bg-fill-selected",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-tertiary",
+      "kind": "token",
+      "label": "bg-fill-tertiary",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-tertiary",
+      "tokenName": "color-bg-fill-tertiary",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-tertiary-active",
+      "kind": "token",
+      "label": "bg-fill-tertiary-active",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-tertiary-active",
+      "tokenName": "color-bg-fill-tertiary-active",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-tertiary-hover",
+      "kind": "token",
+      "label": "bg-fill-tertiary-hover",
+      "parentId": "family:bg/fill",
+      "depth": 3,
+      "role": "bg",
+      "family": "fill",
+      "cssVar": "--p-color-bg-fill-tertiary-hover",
+      "tokenName": "color-bg-fill-tertiary-hover",
+      "light": {
+        "rgba": "rgba(212, 212, 212, 1)",
+        "hex": "#d4d4d4",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(212, 212, 212, 1)",
+        "hex": "#d4d4d4",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/brand",
+      "kind": "family",
+      "label": "Brand",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 9,
+      "role": "bg",
+      "family": "brand"
+    },
+    {
+      "id": "token:color-bg-fill-brand",
+      "kind": "token",
+      "label": "bg-fill-brand",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-fill-brand",
+      "tokenName": "color-bg-fill-brand",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-brand-active",
+      "kind": "token",
+      "label": "bg-fill-brand-active",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-fill-brand-active",
+      "tokenName": "color-bg-fill-brand-active",
+      "light": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-brand-disabled",
+      "kind": "token",
+      "label": "bg-fill-brand-disabled",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-fill-brand-disabled",
+      "tokenName": "color-bg-fill-brand-disabled",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.17)",
+        "hex": "#000000",
+        "alpha": 0.17
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.22)",
+        "hex": "#ffffff",
+        "alpha": 0.22
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-brand-hover",
+      "kind": "token",
+      "label": "bg-fill-brand-hover",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-fill-brand-hover",
+      "tokenName": "color-bg-fill-brand-hover",
+      "light": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(243, 243, 243, 1)",
+        "hex": "#f3f3f3",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-brand-selected",
+      "kind": "token",
+      "label": "bg-fill-brand-selected",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-fill-brand-selected",
+      "tokenName": "color-bg-fill-brand-selected",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(212, 212, 212, 1)",
+        "hex": "#d4d4d4",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-brand",
+      "kind": "token",
+      "label": "bg-surface-brand",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-surface-brand",
+      "tokenName": "color-bg-surface-brand",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-brand-active",
+      "kind": "token",
+      "label": "bg-surface-brand-active",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-surface-brand-active",
+      "tokenName": "color-bg-surface-brand-active",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-brand-hover",
+      "kind": "token",
+      "label": "bg-surface-brand-hover",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-surface-brand-hover",
+      "tokenName": "color-bg-surface-brand-hover",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-brand-selected",
+      "kind": "token",
+      "label": "bg-surface-brand-selected",
+      "parentId": "family:bg/brand",
+      "depth": 3,
+      "role": "bg",
+      "family": "brand",
+      "cssVar": "--p-color-bg-surface-brand-selected",
+      "tokenName": "color-bg-surface-brand-selected",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "family:bg/success",
+      "kind": "family",
+      "label": "Success",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 7,
+      "role": "bg",
+      "family": "success"
+    },
+    {
+      "id": "token:color-bg-fill-success",
+      "kind": "token",
+      "label": "bg-fill-success",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-fill-success",
+      "tokenName": "color-bg-fill-success",
+      "light": {
+        "rgba": "rgba(4, 123, 93, 1)",
+        "hex": "#047b5d",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(4, 123, 93, 1)",
+        "hex": "#047b5d",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-success-active",
+      "kind": "token",
+      "label": "bg-fill-success-active",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-fill-success-active",
+      "tokenName": "color-bg-fill-success-active",
+      "light": {
+        "rgba": "rgba(1, 75, 64, 1)",
+        "hex": "#014b40",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(1, 75, 64, 1)",
+        "hex": "#014b40",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-success-hover",
+      "kind": "token",
+      "label": "bg-fill-success-hover",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-fill-success-hover",
+      "tokenName": "color-bg-fill-success-hover",
+      "light": {
+        "rgba": "rgba(3, 94, 76, 1)",
+        "hex": "#035e4c",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(3, 94, 76, 1)",
+        "hex": "#035e4c",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-success-secondary",
+      "kind": "token",
+      "label": "bg-fill-success-secondary",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-fill-success-secondary",
+      "tokenName": "color-bg-fill-success-secondary",
+      "light": {
+        "rgba": "rgba(175, 254, 191, 1)",
+        "hex": "#affebf",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(175, 254, 191, 1)",
+        "hex": "#affebf",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-success",
+      "kind": "token",
+      "label": "bg-surface-success",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-surface-success",
+      "tokenName": "color-bg-surface-success",
+      "light": {
+        "rgba": "rgba(205, 254, 212, 1)",
+        "hex": "#cdfed4",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(205, 254, 212, 1)",
+        "hex": "#cdfed4",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-success-active",
+      "kind": "token",
+      "label": "bg-surface-success-active",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-surface-success-active",
+      "tokenName": "color-bg-surface-success-active",
+      "light": {
+        "rgba": "rgba(146, 252, 172, 1)",
+        "hex": "#92fcac",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(146, 252, 172, 1)",
+        "hex": "#92fcac",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-success-hover",
+      "kind": "token",
+      "label": "bg-surface-success-hover",
+      "parentId": "family:bg/success",
+      "depth": 3,
+      "role": "bg",
+      "family": "success",
+      "cssVar": "--p-color-bg-surface-success-hover",
+      "tokenName": "color-bg-surface-success-hover",
+      "light": {
+        "rgba": "rgba(175, 254, 191, 1)",
+        "hex": "#affebf",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(175, 254, 191, 1)",
+        "hex": "#affebf",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/info",
+      "kind": "family",
+      "label": "Info",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 7,
+      "role": "bg",
+      "family": "info"
+    },
+    {
+      "id": "token:color-bg-fill-info",
+      "kind": "token",
+      "label": "bg-fill-info",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-fill-info",
+      "tokenName": "color-bg-fill-info",
+      "light": {
+        "rgba": "rgba(145, 208, 255, 1)",
+        "hex": "#91d0ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(145, 208, 255, 1)",
+        "hex": "#91d0ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-info-active",
+      "kind": "token",
+      "label": "bg-fill-info-active",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-fill-info-active",
+      "tokenName": "color-bg-fill-info-active",
+      "light": {
+        "rgba": "rgba(0, 148, 213, 1)",
+        "hex": "#0094d5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 148, 213, 1)",
+        "hex": "#0094d5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-info-hover",
+      "kind": "token",
+      "label": "bg-fill-info-hover",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-fill-info-hover",
+      "tokenName": "color-bg-fill-info-hover",
+      "light": {
+        "rgba": "rgba(81, 192, 255, 1)",
+        "hex": "#51c0ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(81, 192, 255, 1)",
+        "hex": "#51c0ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-info-secondary",
+      "kind": "token",
+      "label": "bg-fill-info-secondary",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-fill-info-secondary",
+      "tokenName": "color-bg-fill-info-secondary",
+      "light": {
+        "rgba": "rgba(213, 235, 255, 1)",
+        "hex": "#d5ebff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(213, 235, 255, 1)",
+        "hex": "#d5ebff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-info",
+      "kind": "token",
+      "label": "bg-surface-info",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-surface-info",
+      "tokenName": "color-bg-surface-info",
+      "light": {
+        "rgba": "rgba(234, 244, 255, 1)",
+        "hex": "#eaf4ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(234, 244, 255, 1)",
+        "hex": "#eaf4ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-info-active",
+      "kind": "token",
+      "label": "bg-surface-info-active",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-surface-info-active",
+      "tokenName": "color-bg-surface-info-active",
+      "light": {
+        "rgba": "rgba(202, 230, 255, 1)",
+        "hex": "#cae6ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(202, 230, 255, 1)",
+        "hex": "#cae6ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-info-hover",
+      "kind": "token",
+      "label": "bg-surface-info-hover",
+      "parentId": "family:bg/info",
+      "depth": 3,
+      "role": "bg",
+      "family": "info",
+      "cssVar": "--p-color-bg-surface-info-hover",
+      "tokenName": "color-bg-surface-info-hover",
+      "light": {
+        "rgba": "rgba(224, 240, 255, 1)",
+        "hex": "#e0f0ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(224, 240, 255, 1)",
+        "hex": "#e0f0ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/caution",
+      "kind": "family",
+      "label": "Caution",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 7,
+      "role": "bg",
+      "family": "caution"
+    },
+    {
+      "id": "token:color-bg-fill-caution",
+      "kind": "token",
+      "label": "bg-fill-caution",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-fill-caution",
+      "tokenName": "color-bg-fill-caution",
+      "light": {
+        "rgba": "rgba(255, 230, 0, 1)",
+        "hex": "#ffe600",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 230, 0, 1)",
+        "hex": "#ffe600",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-caution-active",
+      "kind": "token",
+      "label": "bg-fill-caution-active",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-fill-caution-active",
+      "tokenName": "color-bg-fill-caution-active",
+      "light": {
+        "rgba": "rgba(225, 203, 0, 1)",
+        "hex": "#e1cb00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(225, 203, 0, 1)",
+        "hex": "#e1cb00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-caution-hover",
+      "kind": "token",
+      "label": "bg-fill-caution-hover",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-fill-caution-hover",
+      "tokenName": "color-bg-fill-caution-hover",
+      "light": {
+        "rgba": "rgba(234, 211, 0, 1)",
+        "hex": "#ead300",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(234, 211, 0, 1)",
+        "hex": "#ead300",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-caution-secondary",
+      "kind": "token",
+      "label": "bg-fill-caution-secondary",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-fill-caution-secondary",
+      "tokenName": "color-bg-fill-caution-secondary",
+      "light": {
+        "rgba": "rgba(255, 235, 120, 1)",
+        "hex": "#ffeb78",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 235, 120, 1)",
+        "hex": "#ffeb78",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-caution",
+      "kind": "token",
+      "label": "bg-surface-caution",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-surface-caution",
+      "tokenName": "color-bg-surface-caution",
+      "light": {
+        "rgba": "rgba(255, 248, 219, 1)",
+        "hex": "#fff8db",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 248, 219, 1)",
+        "hex": "#fff8db",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-caution-active",
+      "kind": "token",
+      "label": "bg-surface-caution-active",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-surface-caution-active",
+      "tokenName": "color-bg-surface-caution-active",
+      "light": {
+        "rgba": "rgba(255, 239, 157, 1)",
+        "hex": "#ffef9d",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 239, 157, 1)",
+        "hex": "#ffef9d",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-caution-hover",
+      "kind": "token",
+      "label": "bg-surface-caution-hover",
+      "parentId": "family:bg/caution",
+      "depth": 3,
+      "role": "bg",
+      "family": "caution",
+      "cssVar": "--p-color-bg-surface-caution-hover",
+      "tokenName": "color-bg-surface-caution-hover",
+      "light": {
+        "rgba": "rgba(255, 244, 191, 1)",
+        "hex": "#fff4bf",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 244, 191, 1)",
+        "hex": "#fff4bf",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/warning",
+      "kind": "family",
+      "label": "Warning",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 7,
+      "role": "bg",
+      "family": "warning"
+    },
+    {
+      "id": "token:color-bg-fill-warning",
+      "kind": "token",
+      "label": "bg-fill-warning",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-fill-warning",
+      "tokenName": "color-bg-fill-warning",
+      "light": {
+        "rgba": "rgba(255, 184, 0, 1)",
+        "hex": "#ffb800",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 184, 0, 1)",
+        "hex": "#ffb800",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-warning-active",
+      "kind": "token",
+      "label": "bg-fill-warning-active",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-fill-warning-active",
+      "tokenName": "color-bg-fill-warning-active",
+      "light": {
+        "rgba": "rgba(178, 132, 0, 1)",
+        "hex": "#b28400",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(178, 132, 0, 1)",
+        "hex": "#b28400",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-warning-hover",
+      "kind": "token",
+      "label": "bg-fill-warning-hover",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-fill-warning-hover",
+      "tokenName": "color-bg-fill-warning-hover",
+      "light": {
+        "rgba": "rgba(229, 165, 0, 1)",
+        "hex": "#e5a500",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(229, 165, 0, 1)",
+        "hex": "#e5a500",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-warning-secondary",
+      "kind": "token",
+      "label": "bg-fill-warning-secondary",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-fill-warning-secondary",
+      "tokenName": "color-bg-fill-warning-secondary",
+      "light": {
+        "rgba": "rgba(255, 214, 164, 1)",
+        "hex": "#ffd6a4",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 214, 164, 1)",
+        "hex": "#ffd6a4",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-warning",
+      "kind": "token",
+      "label": "bg-surface-warning",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-surface-warning",
+      "tokenName": "color-bg-surface-warning",
+      "light": {
+        "rgba": "rgba(255, 241, 227, 1)",
+        "hex": "#fff1e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 241, 227, 1)",
+        "hex": "#fff1e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-warning-active",
+      "kind": "token",
+      "label": "bg-surface-warning-active",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-surface-warning-active",
+      "tokenName": "color-bg-surface-warning-active",
+      "light": {
+        "rgba": "rgba(255, 228, 198, 1)",
+        "hex": "#ffe4c6",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 228, 198, 1)",
+        "hex": "#ffe4c6",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-warning-hover",
+      "kind": "token",
+      "label": "bg-surface-warning-hover",
+      "parentId": "family:bg/warning",
+      "depth": 3,
+      "role": "bg",
+      "family": "warning",
+      "cssVar": "--p-color-bg-surface-warning-hover",
+      "tokenName": "color-bg-surface-warning-hover",
+      "light": {
+        "rgba": "rgba(255, 235, 213, 1)",
+        "hex": "#ffebd5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 235, 213, 1)",
+        "hex": "#ffebd5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/critical",
+      "kind": "family",
+      "label": "Critical",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 8,
+      "role": "bg",
+      "family": "critical"
+    },
+    {
+      "id": "token:color-bg-fill-critical",
+      "kind": "token",
+      "label": "bg-fill-critical",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-fill-critical",
+      "tokenName": "color-bg-fill-critical",
+      "light": {
+        "rgba": "rgba(199, 10, 36, 1)",
+        "hex": "#c70a24",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(199, 10, 36, 1)",
+        "hex": "#c70a24",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-critical-active",
+      "kind": "token",
+      "label": "bg-fill-critical-active",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-fill-critical-active",
+      "tokenName": "color-bg-fill-critical-active",
+      "light": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-critical-hover",
+      "kind": "token",
+      "label": "bg-fill-critical-hover",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-fill-critical-hover",
+      "tokenName": "color-bg-fill-critical-hover",
+      "light": {
+        "rgba": "rgba(163, 10, 36, 1)",
+        "hex": "#a30a24",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(163, 10, 36, 1)",
+        "hex": "#a30a24",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-critical-secondary",
+      "kind": "token",
+      "label": "bg-fill-critical-secondary",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-fill-critical-secondary",
+      "tokenName": "color-bg-fill-critical-secondary",
+      "light": {
+        "rgba": "rgba(254, 209, 215, 1)",
+        "hex": "#fed1d7",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(254, 209, 215, 1)",
+        "hex": "#fed1d7",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-critical-selected",
+      "kind": "token",
+      "label": "bg-fill-critical-selected",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-fill-critical-selected",
+      "tokenName": "color-bg-fill-critical-selected",
+      "light": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-critical",
+      "kind": "token",
+      "label": "bg-surface-critical",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-surface-critical",
+      "tokenName": "color-bg-surface-critical",
+      "light": {
+        "rgba": "rgba(254, 232, 235, 1)",
+        "hex": "#fee8eb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(254, 232, 235, 1)",
+        "hex": "#fee8eb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-critical-active",
+      "kind": "token",
+      "label": "bg-surface-critical-active",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-surface-critical-active",
+      "tokenName": "color-bg-surface-critical-active",
+      "light": {
+        "rgba": "rgba(254, 217, 223, 1)",
+        "hex": "#fed9df",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(254, 217, 223, 1)",
+        "hex": "#fed9df",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-critical-hover",
+      "kind": "token",
+      "label": "bg-surface-critical-hover",
+      "parentId": "family:bg/critical",
+      "depth": 3,
+      "role": "bg",
+      "family": "critical",
+      "cssVar": "--p-color-bg-surface-critical-hover",
+      "tokenName": "color-bg-surface-critical-hover",
+      "light": {
+        "rgba": "rgba(254, 225, 230, 1)",
+        "hex": "#fee1e6",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(254, 225, 230, 1)",
+        "hex": "#fee1e6",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/emphasis",
+      "kind": "family",
+      "label": "Emphasis",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 6,
+      "role": "bg",
+      "family": "emphasis"
+    },
+    {
+      "id": "token:color-bg-fill-emphasis",
+      "kind": "token",
+      "label": "bg-fill-emphasis",
+      "parentId": "family:bg/emphasis",
+      "depth": 3,
+      "role": "bg",
+      "family": "emphasis",
+      "cssVar": "--p-color-bg-fill-emphasis",
+      "tokenName": "color-bg-fill-emphasis",
+      "light": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-emphasis-active",
+      "kind": "token",
+      "label": "bg-fill-emphasis-active",
+      "parentId": "family:bg/emphasis",
+      "depth": 3,
+      "role": "bg",
+      "family": "emphasis",
+      "cssVar": "--p-color-bg-fill-emphasis-active",
+      "tokenName": "color-bg-fill-emphasis-active",
+      "light": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-emphasis-hover",
+      "kind": "token",
+      "label": "bg-fill-emphasis-hover",
+      "parentId": "family:bg/emphasis",
+      "depth": 3,
+      "role": "bg",
+      "family": "emphasis",
+      "cssVar": "--p-color-bg-fill-emphasis-hover",
+      "tokenName": "color-bg-fill-emphasis-hover",
+      "light": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-emphasis",
+      "kind": "token",
+      "label": "bg-surface-emphasis",
+      "parentId": "family:bg/emphasis",
+      "depth": 3,
+      "role": "bg",
+      "family": "emphasis",
+      "cssVar": "--p-color-bg-surface-emphasis",
+      "tokenName": "color-bg-surface-emphasis",
+      "light": {
+        "rgba": "rgba(240, 242, 255, 1)",
+        "hex": "#f0f2ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(240, 242, 255, 1)",
+        "hex": "#f0f2ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-emphasis-active",
+      "kind": "token",
+      "label": "bg-surface-emphasis-active",
+      "parentId": "family:bg/emphasis",
+      "depth": 3,
+      "role": "bg",
+      "family": "emphasis",
+      "cssVar": "--p-color-bg-surface-emphasis-active",
+      "tokenName": "color-bg-surface-emphasis-active",
+      "light": {
+        "rgba": "rgba(226, 231, 255, 1)",
+        "hex": "#e2e7ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(226, 231, 255, 1)",
+        "hex": "#e2e7ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-emphasis-hover",
+      "kind": "token",
+      "label": "bg-surface-emphasis-hover",
+      "parentId": "family:bg/emphasis",
+      "depth": 3,
+      "role": "bg",
+      "family": "emphasis",
+      "cssVar": "--p-color-bg-surface-emphasis-hover",
+      "tokenName": "color-bg-surface-emphasis-hover",
+      "light": {
+        "rgba": "rgba(234, 237, 255, 1)",
+        "hex": "#eaedff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(234, 237, 255, 1)",
+        "hex": "#eaedff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/magic",
+      "kind": "family",
+      "label": "Magic",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 7,
+      "role": "bg",
+      "family": "magic"
+    },
+    {
+      "id": "token:color-bg-fill-magic",
+      "kind": "token",
+      "label": "bg-fill-magic",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-fill-magic",
+      "tokenName": "color-bg-fill-magic",
+      "light": {
+        "rgba": "rgba(128, 81, 255, 1)",
+        "hex": "#8051ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(128, 81, 255, 1)",
+        "hex": "#8051ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-magic-secondary",
+      "kind": "token",
+      "label": "bg-fill-magic-secondary",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-fill-magic-secondary",
+      "tokenName": "color-bg-fill-magic-secondary",
+      "light": {
+        "rgba": "rgba(233, 229, 255, 1)",
+        "hex": "#e9e5ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(233, 229, 255, 1)",
+        "hex": "#e9e5ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-magic-secondary-active",
+      "kind": "token",
+      "label": "bg-fill-magic-secondary-active",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-fill-magic-secondary-active",
+      "tokenName": "color-bg-fill-magic-secondary-active",
+      "light": {
+        "rgba": "rgba(223, 217, 255, 1)",
+        "hex": "#dfd9ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(223, 217, 255, 1)",
+        "hex": "#dfd9ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-magic-secondary-hover",
+      "kind": "token",
+      "label": "bg-fill-magic-secondary-hover",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-fill-magic-secondary-hover",
+      "tokenName": "color-bg-fill-magic-secondary-hover",
+      "light": {
+        "rgba": "rgba(228, 222, 255, 1)",
+        "hex": "#e4deff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(228, 222, 255, 1)",
+        "hex": "#e4deff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-magic",
+      "kind": "token",
+      "label": "bg-surface-magic",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-surface-magic",
+      "tokenName": "color-bg-surface-magic",
+      "light": {
+        "rgba": "rgba(248, 247, 255, 1)",
+        "hex": "#f8f7ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(248, 247, 255, 1)",
+        "hex": "#f8f7ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-magic-active",
+      "kind": "token",
+      "label": "bg-surface-magic-active",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-surface-magic-active",
+      "tokenName": "color-bg-surface-magic-active",
+      "light": {
+        "rgba": "rgba(233, 229, 255, 1)",
+        "hex": "#e9e5ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(233, 229, 255, 1)",
+        "hex": "#e9e5ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-magic-hover",
+      "kind": "token",
+      "label": "bg-surface-magic-hover",
+      "parentId": "family:bg/magic",
+      "depth": 3,
+      "role": "bg",
+      "family": "magic",
+      "cssVar": "--p-color-bg-surface-magic-hover",
+      "tokenName": "color-bg-surface-magic-hover",
+      "light": {
+        "rgba": "rgba(243, 241, 255, 1)",
+        "hex": "#f3f1ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(243, 241, 255, 1)",
+        "hex": "#f3f1ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/inverse",
+      "kind": "family",
+      "label": "Inverse",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 5,
+      "role": "bg",
+      "family": "inverse"
+    },
+    {
+      "id": "token:color-bg-fill-inverse",
+      "kind": "token",
+      "label": "bg-fill-inverse",
+      "parentId": "family:bg/inverse",
+      "depth": 3,
+      "role": "bg",
+      "family": "inverse",
+      "cssVar": "--p-color-bg-fill-inverse",
+      "tokenName": "color-bg-fill-inverse",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-inverse-active",
+      "kind": "token",
+      "label": "bg-fill-inverse-active",
+      "parentId": "family:bg/inverse",
+      "depth": 3,
+      "role": "bg",
+      "family": "inverse",
+      "cssVar": "--p-color-bg-fill-inverse-active",
+      "tokenName": "color-bg-fill-inverse-active",
+      "light": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-inverse-hover",
+      "kind": "token",
+      "label": "bg-fill-inverse-hover",
+      "parentId": "family:bg/inverse",
+      "depth": 3,
+      "role": "bg",
+      "family": "inverse",
+      "cssVar": "--p-color-bg-fill-inverse-hover",
+      "tokenName": "color-bg-fill-inverse-hover",
+      "light": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-inverse",
+      "kind": "token",
+      "label": "bg-inverse",
+      "parentId": "family:bg/inverse",
+      "depth": 3,
+      "role": "bg",
+      "family": "inverse",
+      "cssVar": "--p-color-bg-inverse",
+      "tokenName": "color-bg-inverse",
+      "light": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-surface-inverse",
+      "kind": "token",
+      "label": "bg-surface-inverse",
+      "parentId": "family:bg/inverse",
+      "depth": 3,
+      "role": "bg",
+      "family": "inverse",
+      "cssVar": "--p-color-bg-surface-inverse",
+      "tokenName": "color-bg-surface-inverse",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:bg/transparent",
+      "kind": "family",
+      "label": "Transparent",
+      "parentId": "role:bg",
+      "depth": 2,
+      "childCount": 8,
+      "role": "bg",
+      "family": "transparent"
+    },
+    {
+      "id": "token:color-bg-fill-transparent",
+      "kind": "token",
+      "label": "bg-fill-transparent",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent",
+      "tokenName": "color-bg-fill-transparent",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.02)",
+        "hex": "#000000",
+        "alpha": 0.02
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.11)",
+        "hex": "#ffffff",
+        "alpha": 0.11
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-transparent-active",
+      "kind": "token",
+      "label": "bg-fill-transparent-active",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent-active",
+      "tokenName": "color-bg-fill-transparent-active",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.17)",
+        "hex": "#ffffff",
+        "alpha": 0.17
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-transparent-hover",
+      "kind": "token",
+      "label": "bg-fill-transparent-hover",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent-hover",
+      "tokenName": "color-bg-fill-transparent-hover",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.05)",
+        "hex": "#000000",
+        "alpha": 0.05
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.14)",
+        "hex": "#ffffff",
+        "alpha": 0.14
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-fill-transparent-secondary",
+      "kind": "token",
+      "label": "bg-fill-transparent-secondary",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent-secondary",
+      "tokenName": "color-bg-fill-transparent-secondary",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.06)",
+        "hex": "#000000",
+        "alpha": 0.06
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.06)",
+        "hex": "#000000",
+        "alpha": 0.06
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-transparent-secondary-active",
+      "kind": "token",
+      "label": "bg-fill-transparent-secondary-active",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent-secondary-active",
+      "tokenName": "color-bg-fill-transparent-secondary-active",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.11)",
+        "hex": "#000000",
+        "alpha": 0.11
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.11)",
+        "hex": "#000000",
+        "alpha": 0.11
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-transparent-secondary-hover",
+      "kind": "token",
+      "label": "bg-fill-transparent-secondary-hover",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent-secondary-hover",
+      "tokenName": "color-bg-fill-transparent-secondary-hover",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-bg-fill-transparent-selected",
+      "kind": "token",
+      "label": "bg-fill-transparent-selected",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-fill-transparent-selected",
+      "tokenName": "color-bg-fill-transparent-selected",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 0.22)",
+        "hex": "#ffffff",
+        "alpha": 0.22
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-bg-surface-transparent",
+      "kind": "token",
+      "label": "bg-surface-transparent",
+      "parentId": "family:bg/transparent",
+      "depth": 3,
+      "role": "bg",
+      "family": "transparent",
+      "cssVar": "--p-color-bg-surface-transparent",
+      "tokenName": "color-bg-surface-transparent",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0)",
+        "hex": "#000000",
+        "alpha": 0
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0)",
+        "hex": "#000000",
+        "alpha": 0
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:border",
+      "kind": "role",
+      "label": "Border",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 22,
+      "role": "border"
+    },
+    {
+      "id": "family:border/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 3,
+      "role": "border",
+      "family": "base"
+    },
+    {
+      "id": "token:color-border",
+      "kind": "token",
+      "label": "border",
+      "parentId": "family:border/base",
+      "depth": 3,
+      "role": "border",
+      "family": "base",
+      "cssVar": "--p-color-border",
+      "tokenName": "color-border",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-disabled",
+      "kind": "token",
+      "label": "border-disabled",
+      "parentId": "family:border/base",
+      "depth": 3,
+      "role": "border",
+      "family": "base",
+      "cssVar": "--p-color-border-disabled",
+      "tokenName": "color-border-disabled",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-hover",
+      "kind": "token",
+      "label": "border-hover",
+      "parentId": "family:border/base",
+      "depth": 3,
+      "role": "border",
+      "family": "base",
+      "cssVar": "--p-color-border-hover",
+      "tokenName": "color-border-hover",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/brand",
+      "kind": "family",
+      "label": "Brand",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "brand"
+    },
+    {
+      "id": "token:color-border-brand",
+      "kind": "token",
+      "label": "border-brand",
+      "parentId": "family:border/brand",
+      "depth": 3,
+      "role": "border",
+      "family": "brand",
+      "cssVar": "--p-color-border-brand",
+      "tokenName": "color-border-brand",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/success",
+      "kind": "family",
+      "label": "Success",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "success"
+    },
+    {
+      "id": "token:color-border-success",
+      "kind": "token",
+      "label": "border-success",
+      "parentId": "family:border/success",
+      "depth": 3,
+      "role": "border",
+      "family": "success",
+      "cssVar": "--p-color-border-success",
+      "tokenName": "color-border-success",
+      "light": {
+        "rgba": "rgba(146, 252, 172, 1)",
+        "hex": "#92fcac",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(146, 252, 172, 1)",
+        "hex": "#92fcac",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/info",
+      "kind": "family",
+      "label": "Info",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "info"
+    },
+    {
+      "id": "token:color-border-info",
+      "kind": "token",
+      "label": "border-info",
+      "parentId": "family:border/info",
+      "depth": 3,
+      "role": "border",
+      "family": "info",
+      "cssVar": "--p-color-border-info",
+      "tokenName": "color-border-info",
+      "light": {
+        "rgba": "rgba(168, 216, 255, 1)",
+        "hex": "#a8d8ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(168, 216, 255, 1)",
+        "hex": "#a8d8ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/caution",
+      "kind": "family",
+      "label": "Caution",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "caution"
+    },
+    {
+      "id": "token:color-border-caution",
+      "kind": "token",
+      "label": "border-caution",
+      "parentId": "family:border/caution",
+      "depth": 3,
+      "role": "border",
+      "family": "caution",
+      "cssVar": "--p-color-border-caution",
+      "tokenName": "color-border-caution",
+      "light": {
+        "rgba": "rgba(255, 235, 120, 1)",
+        "hex": "#ffeb78",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 235, 120, 1)",
+        "hex": "#ffeb78",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/warning",
+      "kind": "family",
+      "label": "Warning",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "warning"
+    },
+    {
+      "id": "token:color-border-warning",
+      "kind": "token",
+      "label": "border-warning",
+      "parentId": "family:border/warning",
+      "depth": 3,
+      "role": "border",
+      "family": "warning",
+      "cssVar": "--p-color-border-warning",
+      "tokenName": "color-border-warning",
+      "light": {
+        "rgba": "rgba(255, 200, 121, 1)",
+        "hex": "#ffc879",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 200, 121, 1)",
+        "hex": "#ffc879",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/critical",
+      "kind": "family",
+      "label": "Critical",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 2,
+      "role": "border",
+      "family": "critical"
+    },
+    {
+      "id": "token:color-border-critical",
+      "kind": "token",
+      "label": "border-critical",
+      "parentId": "family:border/critical",
+      "depth": 3,
+      "role": "border",
+      "family": "critical",
+      "cssVar": "--p-color-border-critical",
+      "tokenName": "color-border-critical",
+      "light": {
+        "rgba": "rgba(254, 193, 199, 1)",
+        "hex": "#fec1c7",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(254, 193, 199, 1)",
+        "hex": "#fec1c7",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-critical-secondary",
+      "kind": "token",
+      "label": "border-critical-secondary",
+      "parentId": "family:border/critical",
+      "depth": 3,
+      "role": "border",
+      "family": "critical",
+      "cssVar": "--p-color-border-critical-secondary",
+      "tokenName": "color-border-critical-secondary",
+      "light": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/emphasis",
+      "kind": "family",
+      "label": "Emphasis",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 3,
+      "role": "border",
+      "family": "emphasis"
+    },
+    {
+      "id": "token:color-border-emphasis",
+      "kind": "token",
+      "label": "border-emphasis",
+      "parentId": "family:border/emphasis",
+      "depth": 3,
+      "role": "border",
+      "family": "emphasis",
+      "cssVar": "--p-color-border-emphasis",
+      "tokenName": "color-border-emphasis",
+      "light": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-emphasis-active",
+      "kind": "token",
+      "label": "border-emphasis-active",
+      "parentId": "family:border/emphasis",
+      "depth": 3,
+      "role": "border",
+      "family": "emphasis",
+      "cssVar": "--p-color-border-emphasis-active",
+      "tokenName": "color-border-emphasis-active",
+      "light": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-emphasis-hover",
+      "kind": "token",
+      "label": "border-emphasis-hover",
+      "parentId": "family:border/emphasis",
+      "depth": 3,
+      "role": "border",
+      "family": "emphasis",
+      "cssVar": "--p-color-border-emphasis-hover",
+      "tokenName": "color-border-emphasis-hover",
+      "light": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/magic",
+      "kind": "family",
+      "label": "Magic",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 3,
+      "role": "border",
+      "family": "magic"
+    },
+    {
+      "id": "token:color-border-magic",
+      "kind": "token",
+      "label": "border-magic",
+      "parentId": "family:border/magic",
+      "depth": 3,
+      "role": "border",
+      "family": "magic",
+      "cssVar": "--p-color-border-magic",
+      "tokenName": "color-border-magic",
+      "light": {
+        "rgba": "rgba(228, 222, 255, 1)",
+        "hex": "#e4deff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(228, 222, 255, 1)",
+        "hex": "#e4deff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-magic-secondary",
+      "kind": "token",
+      "label": "border-magic-secondary",
+      "parentId": "family:border/magic",
+      "depth": 3,
+      "role": "border",
+      "family": "magic",
+      "cssVar": "--p-color-border-magic-secondary",
+      "tokenName": "color-border-magic-secondary",
+      "light": {
+        "rgba": "rgba(148, 116, 255, 1)",
+        "hex": "#9474ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(148, 116, 255, 1)",
+        "hex": "#9474ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-magic-secondary-hover",
+      "kind": "token",
+      "label": "border-magic-secondary-hover",
+      "parentId": "family:border/magic",
+      "depth": 3,
+      "role": "border",
+      "family": "magic",
+      "cssVar": "--p-color-border-magic-secondary-hover",
+      "tokenName": "color-border-magic-secondary-hover",
+      "light": {
+        "rgba": "rgba(128, 81, 255, 1)",
+        "hex": "#8051ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(128, 81, 255, 1)",
+        "hex": "#8051ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/inverse",
+      "kind": "family",
+      "label": "Inverse",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 3,
+      "role": "border",
+      "family": "inverse"
+    },
+    {
+      "id": "token:color-border-inverse",
+      "kind": "token",
+      "label": "border-inverse",
+      "parentId": "family:border/inverse",
+      "depth": 3,
+      "role": "border",
+      "family": "inverse",
+      "cssVar": "--p-color-border-inverse",
+      "tokenName": "color-border-inverse",
+      "light": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-inverse-active",
+      "kind": "token",
+      "label": "border-inverse-active",
+      "parentId": "family:border/inverse",
+      "depth": 3,
+      "role": "border",
+      "family": "inverse",
+      "cssVar": "--p-color-border-inverse-active",
+      "tokenName": "color-border-inverse-active",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-border-inverse-hover",
+      "kind": "token",
+      "label": "border-inverse-hover",
+      "parentId": "family:border/inverse",
+      "depth": 3,
+      "role": "border",
+      "family": "inverse",
+      "cssVar": "--p-color-border-inverse-hover",
+      "tokenName": "color-border-inverse-hover",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/focus",
+      "kind": "family",
+      "label": "Focus",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "focus"
+    },
+    {
+      "id": "token:color-border-focus",
+      "kind": "token",
+      "label": "border-focus",
+      "parentId": "family:border/focus",
+      "depth": 3,
+      "role": "border",
+      "family": "focus",
+      "cssVar": "--p-color-border-focus",
+      "tokenName": "color-border-focus",
+      "light": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:border/secondary",
+      "kind": "family",
+      "label": "Secondary",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "secondary"
+    },
+    {
+      "id": "token:color-border-secondary",
+      "kind": "token",
+      "label": "border-secondary",
+      "parentId": "family:border/secondary",
+      "depth": 3,
+      "role": "border",
+      "family": "secondary",
+      "cssVar": "--p-color-border-secondary",
+      "tokenName": "color-border-secondary",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "family:border/tertiary",
+      "kind": "family",
+      "label": "Tertiary",
+      "parentId": "role:border",
+      "depth": 2,
+      "childCount": 1,
+      "role": "border",
+      "family": "tertiary"
+    },
+    {
+      "id": "token:color-border-tertiary",
+      "kind": "token",
+      "label": "border-tertiary",
+      "parentId": "family:border/tertiary",
+      "depth": 3,
+      "role": "border",
+      "family": "tertiary",
+      "cssVar": "--p-color-border-tertiary",
+      "tokenName": "color-border-tertiary",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:checkbox",
+      "kind": "role",
+      "label": "Checkbox",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 2,
+      "role": "checkbox"
+    },
+    {
+      "id": "family:checkbox/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:checkbox",
+      "depth": 2,
+      "childCount": 1,
+      "role": "checkbox",
+      "family": "base"
+    },
+    {
+      "id": "token:color-checkbox-icon-disabled",
+      "kind": "token",
+      "label": "checkbox-icon-disabled",
+      "parentId": "family:checkbox/base",
+      "depth": 3,
+      "role": "checkbox",
+      "family": "base",
+      "cssVar": "--p-color-checkbox-icon-disabled",
+      "tokenName": "color-checkbox-icon-disabled",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:checkbox/surface",
+      "kind": "family",
+      "label": "Surface",
+      "parentId": "role:checkbox",
+      "depth": 2,
+      "childCount": 1,
+      "role": "checkbox",
+      "family": "surface"
+    },
+    {
+      "id": "token:color-checkbox-bg-surface-disabled",
+      "kind": "token",
+      "label": "checkbox-bg-surface-disabled",
+      "parentId": "family:checkbox/surface",
+      "depth": 3,
+      "role": "checkbox",
+      "family": "surface",
+      "cssVar": "--p-color-checkbox-bg-surface-disabled",
+      "tokenName": "color-checkbox-bg-surface-disabled",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:icon",
+      "kind": "role",
+      "label": "Icon",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 18,
+      "role": "icon"
+    },
+    {
+      "id": "family:icon/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 4,
+      "role": "icon",
+      "family": "base"
+    },
+    {
+      "id": "token:color-icon",
+      "kind": "token",
+      "label": "icon",
+      "parentId": "family:icon/base",
+      "depth": 3,
+      "role": "icon",
+      "family": "base",
+      "cssVar": "--p-color-icon",
+      "tokenName": "color-icon",
+      "light": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-icon-active",
+      "kind": "token",
+      "label": "icon-active",
+      "parentId": "family:icon/base",
+      "depth": 3,
+      "role": "icon",
+      "family": "base",
+      "cssVar": "--p-color-icon-active",
+      "tokenName": "color-icon-active",
+      "light": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-icon-disabled",
+      "kind": "token",
+      "label": "icon-disabled",
+      "parentId": "family:icon/base",
+      "depth": 3,
+      "role": "icon",
+      "family": "base",
+      "cssVar": "--p-color-icon-disabled",
+      "tokenName": "color-icon-disabled",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-icon-hover",
+      "kind": "token",
+      "label": "icon-hover",
+      "parentId": "family:icon/base",
+      "depth": 3,
+      "role": "icon",
+      "family": "base",
+      "cssVar": "--p-color-icon-hover",
+      "tokenName": "color-icon-hover",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/brand",
+      "kind": "family",
+      "label": "Brand",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "brand"
+    },
+    {
+      "id": "token:color-icon-brand",
+      "kind": "token",
+      "label": "icon-brand",
+      "parentId": "family:icon/brand",
+      "depth": 3,
+      "role": "icon",
+      "family": "brand",
+      "cssVar": "--p-color-icon-brand",
+      "tokenName": "color-icon-brand",
+      "light": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "family:icon/success",
+      "kind": "family",
+      "label": "Success",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "success"
+    },
+    {
+      "id": "token:color-icon-success",
+      "kind": "token",
+      "label": "icon-success",
+      "parentId": "family:icon/success",
+      "depth": 3,
+      "role": "icon",
+      "family": "success",
+      "cssVar": "--p-color-icon-success",
+      "tokenName": "color-icon-success",
+      "light": {
+        "rgba": "rgba(4, 123, 93, 1)",
+        "hex": "#047b5d",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(4, 123, 93, 1)",
+        "hex": "#047b5d",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/info",
+      "kind": "family",
+      "label": "Info",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "info"
+    },
+    {
+      "id": "token:color-icon-info",
+      "kind": "token",
+      "label": "icon-info",
+      "parentId": "family:icon/info",
+      "depth": 3,
+      "role": "icon",
+      "family": "info",
+      "cssVar": "--p-color-icon-info",
+      "tokenName": "color-icon-info",
+      "light": {
+        "rgba": "rgba(0, 148, 213, 1)",
+        "hex": "#0094d5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 148, 213, 1)",
+        "hex": "#0094d5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/caution",
+      "kind": "family",
+      "label": "Caution",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "caution"
+    },
+    {
+      "id": "token:color-icon-caution",
+      "kind": "token",
+      "label": "icon-caution",
+      "parentId": "family:icon/caution",
+      "depth": 3,
+      "role": "icon",
+      "family": "caution",
+      "cssVar": "--p-color-icon-caution",
+      "tokenName": "color-icon-caution",
+      "light": {
+        "rgba": "rgba(153, 138, 0, 1)",
+        "hex": "#998a00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(153, 138, 0, 1)",
+        "hex": "#998a00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/warning",
+      "kind": "family",
+      "label": "Warning",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "warning"
+    },
+    {
+      "id": "token:color-icon-warning",
+      "kind": "token",
+      "label": "icon-warning",
+      "parentId": "family:icon/warning",
+      "depth": 3,
+      "role": "icon",
+      "family": "warning",
+      "cssVar": "--p-color-icon-warning",
+      "tokenName": "color-icon-warning",
+      "light": {
+        "rgba": "rgba(178, 132, 0, 1)",
+        "hex": "#b28400",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(178, 132, 0, 1)",
+        "hex": "#b28400",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/critical",
+      "kind": "family",
+      "label": "Critical",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "critical"
+    },
+    {
+      "id": "token:color-icon-critical",
+      "kind": "token",
+      "label": "icon-critical",
+      "parentId": "family:icon/critical",
+      "depth": 3,
+      "role": "icon",
+      "family": "critical",
+      "cssVar": "--p-color-icon-critical",
+      "tokenName": "color-icon-critical",
+      "light": {
+        "rgba": "rgba(226, 44, 56, 1)",
+        "hex": "#e22c38",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(226, 44, 56, 1)",
+        "hex": "#e22c38",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/emphasis",
+      "kind": "family",
+      "label": "Emphasis",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 3,
+      "role": "icon",
+      "family": "emphasis"
+    },
+    {
+      "id": "token:color-icon-emphasis",
+      "kind": "token",
+      "label": "icon-emphasis",
+      "parentId": "family:icon/emphasis",
+      "depth": 3,
+      "role": "icon",
+      "family": "emphasis",
+      "cssVar": "--p-color-icon-emphasis",
+      "tokenName": "color-icon-emphasis",
+      "light": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-icon-emphasis-active",
+      "kind": "token",
+      "label": "icon-emphasis-active",
+      "parentId": "family:icon/emphasis",
+      "depth": 3,
+      "role": "icon",
+      "family": "emphasis",
+      "cssVar": "--p-color-icon-emphasis-active",
+      "tokenName": "color-icon-emphasis-active",
+      "light": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-icon-emphasis-hover",
+      "kind": "token",
+      "label": "icon-emphasis-hover",
+      "parentId": "family:icon/emphasis",
+      "depth": 3,
+      "role": "icon",
+      "family": "emphasis",
+      "cssVar": "--p-color-icon-emphasis-hover",
+      "tokenName": "color-icon-emphasis-hover",
+      "light": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/magic",
+      "kind": "family",
+      "label": "Magic",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "magic"
+    },
+    {
+      "id": "token:color-icon-magic",
+      "kind": "token",
+      "label": "icon-magic",
+      "parentId": "family:icon/magic",
+      "depth": 3,
+      "role": "icon",
+      "family": "magic",
+      "cssVar": "--p-color-icon-magic",
+      "tokenName": "color-icon-magic",
+      "light": {
+        "rgba": "rgba(128, 81, 255, 1)",
+        "hex": "#8051ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(128, 81, 255, 1)",
+        "hex": "#8051ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/inverse",
+      "kind": "family",
+      "label": "Inverse",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 1,
+      "role": "icon",
+      "family": "inverse"
+    },
+    {
+      "id": "token:color-icon-inverse",
+      "kind": "token",
+      "label": "icon-inverse",
+      "parentId": "family:icon/inverse",
+      "depth": 3,
+      "role": "icon",
+      "family": "inverse",
+      "cssVar": "--p-color-icon-inverse",
+      "tokenName": "color-icon-inverse",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:icon/secondary",
+      "kind": "family",
+      "label": "Secondary",
+      "parentId": "role:icon",
+      "depth": 2,
+      "childCount": 3,
+      "role": "icon",
+      "family": "secondary"
+    },
+    {
+      "id": "token:color-icon-secondary",
+      "kind": "token",
+      "label": "icon-secondary",
+      "parentId": "family:icon/secondary",
+      "depth": 3,
+      "role": "icon",
+      "family": "secondary",
+      "cssVar": "--p-color-icon-secondary",
+      "tokenName": "color-icon-secondary",
+      "light": {
+        "rgba": "rgba(138, 138, 138, 1)",
+        "hex": "#8a8a8a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-icon-secondary-active",
+      "kind": "token",
+      "label": "icon-secondary-active",
+      "parentId": "family:icon/secondary",
+      "depth": 3,
+      "role": "icon",
+      "family": "secondary",
+      "cssVar": "--p-color-icon-secondary-active",
+      "tokenName": "color-icon-secondary-active",
+      "light": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-icon-secondary-hover",
+      "kind": "token",
+      "label": "icon-secondary-hover",
+      "parentId": "family:icon/secondary",
+      "depth": 3,
+      "role": "icon",
+      "family": "secondary",
+      "cssVar": "--p-color-icon-secondary-hover",
+      "tokenName": "color-icon-secondary-hover",
+      "light": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:input",
+      "kind": "role",
+      "label": "Input",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 6,
+      "role": "input"
+    },
+    {
+      "id": "family:input/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:input",
+      "depth": 2,
+      "childCount": 3,
+      "role": "input",
+      "family": "base"
+    },
+    {
+      "id": "token:color-input-border",
+      "kind": "token",
+      "label": "input-border",
+      "parentId": "family:input/base",
+      "depth": 3,
+      "role": "input",
+      "family": "base",
+      "cssVar": "--p-color-input-border",
+      "tokenName": "color-input-border",
+      "light": {
+        "rgba": "rgba(138, 138, 138, 1)",
+        "hex": "#8a8a8a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(138, 138, 138, 1)",
+        "hex": "#8a8a8a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-input-border-active",
+      "kind": "token",
+      "label": "input-border-active",
+      "parentId": "family:input/base",
+      "depth": 3,
+      "role": "input",
+      "family": "base",
+      "cssVar": "--p-color-input-border-active",
+      "tokenName": "color-input-border-active",
+      "light": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(26, 26, 26, 1)",
+        "hex": "#1a1a1a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-input-border-hover",
+      "kind": "token",
+      "label": "input-border-hover",
+      "parentId": "family:input/base",
+      "depth": 3,
+      "role": "input",
+      "family": "base",
+      "cssVar": "--p-color-input-border-hover",
+      "tokenName": "color-input-border-hover",
+      "light": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:input/surface",
+      "kind": "family",
+      "label": "Surface",
+      "parentId": "role:input",
+      "depth": 2,
+      "childCount": 3,
+      "role": "input",
+      "family": "surface"
+    },
+    {
+      "id": "token:color-input-bg-surface",
+      "kind": "token",
+      "label": "input-bg-surface",
+      "parentId": "family:input/surface",
+      "depth": 3,
+      "role": "input",
+      "family": "surface",
+      "cssVar": "--p-color-input-bg-surface",
+      "tokenName": "color-input-bg-surface",
+      "light": {
+        "rgba": "rgba(253, 253, 253, 1)",
+        "hex": "#fdfdfd",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(253, 253, 253, 1)",
+        "hex": "#fdfdfd",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-input-bg-surface-active",
+      "kind": "token",
+      "label": "input-bg-surface-active",
+      "parentId": "family:input/surface",
+      "depth": 3,
+      "role": "input",
+      "family": "surface",
+      "cssVar": "--p-color-input-bg-surface-active",
+      "tokenName": "color-input-bg-surface-active",
+      "light": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(247, 247, 247, 1)",
+        "hex": "#f7f7f7",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-input-bg-surface-hover",
+      "kind": "token",
+      "label": "input-bg-surface-hover",
+      "parentId": "family:input/surface",
+      "depth": 3,
+      "role": "input",
+      "family": "surface",
+      "cssVar": "--p-color-input-bg-surface-hover",
+      "tokenName": "color-input-bg-surface-hover",
+      "light": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:nav",
+      "kind": "role",
+      "label": "Nav",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 5,
+      "role": "nav"
+    },
+    {
+      "id": "family:nav/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:nav",
+      "depth": 2,
+      "childCount": 1,
+      "role": "nav",
+      "family": "base"
+    },
+    {
+      "id": "token:color-nav-bg",
+      "kind": "token",
+      "label": "nav-bg",
+      "parentId": "family:nav/base",
+      "depth": 3,
+      "role": "nav",
+      "family": "base",
+      "cssVar": "--p-color-nav-bg",
+      "tokenName": "color-nav-bg",
+      "light": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(235, 235, 235, 1)",
+        "hex": "#ebebeb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:nav/surface",
+      "kind": "family",
+      "label": "Surface",
+      "parentId": "role:nav",
+      "depth": 2,
+      "childCount": 4,
+      "role": "nav",
+      "family": "surface"
+    },
+    {
+      "id": "token:color-nav-bg-surface",
+      "kind": "token",
+      "label": "nav-bg-surface",
+      "parentId": "family:nav/surface",
+      "depth": 3,
+      "role": "nav",
+      "family": "surface",
+      "cssVar": "--p-color-nav-bg-surface",
+      "tokenName": "color-nav-bg-surface",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.02)",
+        "hex": "#000000",
+        "alpha": 0.02
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.02)",
+        "hex": "#000000",
+        "alpha": 0.02
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-nav-bg-surface-active",
+      "kind": "token",
+      "label": "nav-bg-surface-active",
+      "parentId": "family:nav/surface",
+      "depth": 3,
+      "role": "nav",
+      "family": "surface",
+      "cssVar": "--p-color-nav-bg-surface-active",
+      "tokenName": "color-nav-bg-surface-active",
+      "light": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-nav-bg-surface-hover",
+      "kind": "token",
+      "label": "nav-bg-surface-hover",
+      "parentId": "family:nav/surface",
+      "depth": 3,
+      "role": "nav",
+      "family": "surface",
+      "cssVar": "--p-color-nav-bg-surface-hover",
+      "tokenName": "color-nav-bg-surface-hover",
+      "light": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(241, 241, 241, 1)",
+        "hex": "#f1f1f1",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-nav-bg-surface-selected",
+      "kind": "token",
+      "label": "nav-bg-surface-selected",
+      "parentId": "family:nav/surface",
+      "depth": 3,
+      "role": "nav",
+      "family": "surface",
+      "cssVar": "--p-color-nav-bg-surface-selected",
+      "tokenName": "color-nav-bg-surface-selected",
+      "light": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(250, 250, 250, 1)",
+        "hex": "#fafafa",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:radio",
+      "kind": "role",
+      "label": "Radio",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 2,
+      "role": "radio"
+    },
+    {
+      "id": "family:radio/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:radio",
+      "depth": 2,
+      "childCount": 1,
+      "role": "radio",
+      "family": "base"
+    },
+    {
+      "id": "token:color-radio-button-icon-disabled",
+      "kind": "token",
+      "label": "radio-button-icon-disabled",
+      "parentId": "family:radio/base",
+      "depth": 3,
+      "role": "radio",
+      "family": "base",
+      "cssVar": "--p-color-radio-button-icon-disabled",
+      "tokenName": "color-radio-button-icon-disabled",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:radio/surface",
+      "kind": "family",
+      "label": "Surface",
+      "parentId": "role:radio",
+      "depth": 2,
+      "childCount": 1,
+      "role": "radio",
+      "family": "surface"
+    },
+    {
+      "id": "token:color-radio-button-bg-surface-disabled",
+      "kind": "token",
+      "label": "radio-button-bg-surface-disabled",
+      "parentId": "family:radio/surface",
+      "depth": 3,
+      "role": "radio",
+      "family": "surface",
+      "cssVar": "--p-color-radio-button-bg-surface-disabled",
+      "tokenName": "color-radio-button-bg-surface-disabled",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.08)",
+        "hex": "#000000",
+        "alpha": 0.08
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:scrollbar",
+      "kind": "role",
+      "label": "Scrollbar",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 2,
+      "role": "scrollbar"
+    },
+    {
+      "id": "family:scrollbar/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:scrollbar",
+      "depth": 2,
+      "childCount": 2,
+      "role": "scrollbar",
+      "family": "base"
+    },
+    {
+      "id": "token:color-scrollbar-thumb-bg",
+      "kind": "token",
+      "label": "scrollbar-thumb-bg",
+      "parentId": "family:scrollbar/base",
+      "depth": 3,
+      "role": "scrollbar",
+      "family": "base",
+      "cssVar": "--p-color-scrollbar-thumb-bg",
+      "tokenName": "color-scrollbar-thumb-bg",
+      "light": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-scrollbar-thumb-bg-hover",
+      "kind": "token",
+      "label": "scrollbar-thumb-bg-hover",
+      "parentId": "family:scrollbar/base",
+      "depth": 3,
+      "role": "scrollbar",
+      "family": "base",
+      "cssVar": "--p-color-scrollbar-thumb-bg-hover",
+      "tokenName": "color-scrollbar-thumb-bg-hover",
+      "light": {
+        "rgba": "rgba(138, 138, 138, 1)",
+        "hex": "#8a8a8a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(138, 138, 138, 1)",
+        "hex": "#8a8a8a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "role:text",
+      "kind": "role",
+      "label": "Text",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 49,
+      "role": "text"
+    },
+    {
+      "id": "family:text/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 2,
+      "role": "text",
+      "family": "base"
+    },
+    {
+      "id": "token:color-text",
+      "kind": "token",
+      "label": "text",
+      "parentId": "family:text/base",
+      "depth": 3,
+      "role": "text",
+      "family": "base",
+      "cssVar": "--p-color-text",
+      "tokenName": "color-text",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-text-disabled",
+      "kind": "token",
+      "label": "text-disabled",
+      "parentId": "family:text/base",
+      "depth": 3,
+      "role": "text",
+      "family": "base",
+      "cssVar": "--p-color-text-disabled",
+      "tokenName": "color-text-disabled",
+      "light": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "family:text/brand",
+      "kind": "family",
+      "label": "Brand",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 6,
+      "role": "text",
+      "family": "brand"
+    },
+    {
+      "id": "token:color-text-brand",
+      "kind": "token",
+      "label": "text-brand",
+      "parentId": "family:text/brand",
+      "depth": 3,
+      "role": "text",
+      "family": "brand",
+      "cssVar": "--p-color-text-brand",
+      "tokenName": "color-text-brand",
+      "light": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(74, 74, 74, 1)",
+        "hex": "#4a4a4a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-brand-hover",
+      "kind": "token",
+      "label": "text-brand-hover",
+      "parentId": "family:text/brand",
+      "depth": 3,
+      "role": "text",
+      "family": "brand",
+      "cssVar": "--p-color-text-brand-hover",
+      "tokenName": "color-text-brand-hover",
+      "light": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-brand-on-bg-fill",
+      "kind": "token",
+      "label": "text-brand-on-bg-fill",
+      "parentId": "family:text/brand",
+      "depth": 3,
+      "role": "text",
+      "family": "brand",
+      "cssVar": "--p-color-text-brand-on-bg-fill",
+      "tokenName": "color-text-brand-on-bg-fill",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(48, 48, 48, 1)",
+        "hex": "#303030",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-text-brand-on-bg-fill-active",
+      "kind": "token",
+      "label": "text-brand-on-bg-fill-active",
+      "parentId": "family:text/brand",
+      "depth": 3,
+      "role": "text",
+      "family": "brand",
+      "cssVar": "--p-color-text-brand-on-bg-fill-active",
+      "tokenName": "color-text-brand-on-bg-fill-active",
+      "light": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(204, 204, 204, 1)",
+        "hex": "#cccccc",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-brand-on-bg-fill-disabled",
+      "kind": "token",
+      "label": "text-brand-on-bg-fill-disabled",
+      "parentId": "family:text/brand",
+      "depth": 3,
+      "role": "text",
+      "family": "brand",
+      "cssVar": "--p-color-text-brand-on-bg-fill-disabled",
+      "tokenName": "color-text-brand-on-bg-fill-disabled",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(138, 138, 138, 1)",
+        "hex": "#8a8a8a",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-text-brand-on-bg-fill-hover",
+      "kind": "token",
+      "label": "text-brand-on-bg-fill-hover",
+      "parentId": "family:text/brand",
+      "depth": 3,
+      "role": "text",
+      "family": "brand",
+      "cssVar": "--p-color-text-brand-on-bg-fill-hover",
+      "tokenName": "color-text-brand-on-bg-fill-hover",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/success",
+      "kind": "family",
+      "label": "Success",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 5,
+      "role": "text",
+      "family": "success"
+    },
+    {
+      "id": "token:color-text-success",
+      "kind": "token",
+      "label": "text-success",
+      "parentId": "family:text/success",
+      "depth": 3,
+      "role": "text",
+      "family": "success",
+      "cssVar": "--p-color-text-success",
+      "tokenName": "color-text-success",
+      "light": {
+        "rgba": "rgba(1, 75, 64, 1)",
+        "hex": "#014b40",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(1, 75, 64, 1)",
+        "hex": "#014b40",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-success-active",
+      "kind": "token",
+      "label": "text-success-active",
+      "parentId": "family:text/success",
+      "depth": 3,
+      "role": "text",
+      "family": "success",
+      "cssVar": "--p-color-text-success-active",
+      "tokenName": "color-text-success-active",
+      "light": {
+        "rgba": "rgba(2, 38, 34, 1)",
+        "hex": "#022622",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(2, 38, 34, 1)",
+        "hex": "#022622",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-success-hover",
+      "kind": "token",
+      "label": "text-success-hover",
+      "parentId": "family:text/success",
+      "depth": 3,
+      "role": "text",
+      "family": "success",
+      "cssVar": "--p-color-text-success-hover",
+      "tokenName": "color-text-success-hover",
+      "light": {
+        "rgba": "rgba(7, 54, 48, 1)",
+        "hex": "#073630",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(7, 54, 48, 1)",
+        "hex": "#073630",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-success-on-bg-fill",
+      "kind": "token",
+      "label": "text-success-on-bg-fill",
+      "parentId": "family:text/success",
+      "depth": 3,
+      "role": "text",
+      "family": "success",
+      "cssVar": "--p-color-text-success-on-bg-fill",
+      "tokenName": "color-text-success-on-bg-fill",
+      "light": {
+        "rgba": "rgba(250, 255, 251, 1)",
+        "hex": "#fafffb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(250, 255, 251, 1)",
+        "hex": "#fafffb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-success-secondary",
+      "kind": "token",
+      "label": "text-success-secondary",
+      "parentId": "family:text/success",
+      "depth": 3,
+      "role": "text",
+      "family": "success",
+      "cssVar": "--p-color-text-success-secondary",
+      "tokenName": "color-text-success-secondary",
+      "light": {
+        "rgba": "rgba(4, 123, 93, 1)",
+        "hex": "#047b5d",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(4, 123, 93, 1)",
+        "hex": "#047b5d",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/info",
+      "kind": "family",
+      "label": "Info",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 5,
+      "role": "text",
+      "family": "info"
+    },
+    {
+      "id": "token:color-text-info",
+      "kind": "token",
+      "label": "text-info",
+      "parentId": "family:text/info",
+      "depth": 3,
+      "role": "text",
+      "family": "info",
+      "cssVar": "--p-color-text-info",
+      "tokenName": "color-text-info",
+      "light": {
+        "rgba": "rgba(0, 58, 90, 1)",
+        "hex": "#003a5a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 58, 90, 1)",
+        "hex": "#003a5a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-info-active",
+      "kind": "token",
+      "label": "text-info-active",
+      "parentId": "family:text/info",
+      "depth": 3,
+      "role": "text",
+      "family": "info",
+      "cssVar": "--p-color-text-info-active",
+      "tokenName": "color-text-info-active",
+      "light": {
+        "rgba": "rgba(0, 33, 51, 1)",
+        "hex": "#002133",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 33, 51, 1)",
+        "hex": "#002133",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-info-hover",
+      "kind": "token",
+      "label": "text-info-hover",
+      "parentId": "family:text/info",
+      "depth": 3,
+      "role": "text",
+      "family": "info",
+      "cssVar": "--p-color-text-info-hover",
+      "tokenName": "color-text-info-hover",
+      "light": {
+        "rgba": "rgba(0, 58, 90, 1)",
+        "hex": "#003a5a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 58, 90, 1)",
+        "hex": "#003a5a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-info-on-bg-fill",
+      "kind": "token",
+      "label": "text-info-on-bg-fill",
+      "parentId": "family:text/info",
+      "depth": 3,
+      "role": "text",
+      "family": "info",
+      "cssVar": "--p-color-text-info-on-bg-fill",
+      "tokenName": "color-text-info-on-bg-fill",
+      "light": {
+        "rgba": "rgba(0, 33, 51, 1)",
+        "hex": "#002133",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 33, 51, 1)",
+        "hex": "#002133",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-info-secondary",
+      "kind": "token",
+      "label": "text-info-secondary",
+      "parentId": "family:text/info",
+      "depth": 3,
+      "role": "text",
+      "family": "info",
+      "cssVar": "--p-color-text-info-secondary",
+      "tokenName": "color-text-info-secondary",
+      "light": {
+        "rgba": "rgba(0, 124, 180, 1)",
+        "hex": "#007cb4",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 124, 180, 1)",
+        "hex": "#007cb4",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/caution",
+      "kind": "family",
+      "label": "Caution",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 5,
+      "role": "text",
+      "family": "caution"
+    },
+    {
+      "id": "token:color-text-caution",
+      "kind": "token",
+      "label": "text-caution",
+      "parentId": "family:text/caution",
+      "depth": 3,
+      "role": "text",
+      "family": "caution",
+      "cssVar": "--p-color-text-caution",
+      "tokenName": "color-text-caution",
+      "light": {
+        "rgba": "rgba(79, 71, 0, 1)",
+        "hex": "#4f4700",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(79, 71, 0, 1)",
+        "hex": "#4f4700",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-caution-active",
+      "kind": "token",
+      "label": "text-caution-active",
+      "parentId": "family:text/caution",
+      "depth": 3,
+      "role": "text",
+      "family": "caution",
+      "cssVar": "--p-color-text-caution-active",
+      "tokenName": "color-text-caution-active",
+      "light": {
+        "rgba": "rgba(31, 28, 0, 1)",
+        "hex": "#1f1c00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(31, 28, 0, 1)",
+        "hex": "#1f1c00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-caution-hover",
+      "kind": "token",
+      "label": "text-caution-hover",
+      "parentId": "family:text/caution",
+      "depth": 3,
+      "role": "text",
+      "family": "caution",
+      "cssVar": "--p-color-text-caution-hover",
+      "tokenName": "color-text-caution-hover",
+      "light": {
+        "rgba": "rgba(51, 46, 0, 1)",
+        "hex": "#332e00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(51, 46, 0, 1)",
+        "hex": "#332e00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-caution-on-bg-fill",
+      "kind": "token",
+      "label": "text-caution-on-bg-fill",
+      "parentId": "family:text/caution",
+      "depth": 3,
+      "role": "text",
+      "family": "caution",
+      "cssVar": "--p-color-text-caution-on-bg-fill",
+      "tokenName": "color-text-caution-on-bg-fill",
+      "light": {
+        "rgba": "rgba(51, 46, 0, 1)",
+        "hex": "#332e00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(51, 46, 0, 1)",
+        "hex": "#332e00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-caution-secondary",
+      "kind": "token",
+      "label": "text-caution-secondary",
+      "parentId": "family:text/caution",
+      "depth": 3,
+      "role": "text",
+      "family": "caution",
+      "cssVar": "--p-color-text-caution-secondary",
+      "tokenName": "color-text-caution-secondary",
+      "light": {
+        "rgba": "rgba(130, 117, 0, 1)",
+        "hex": "#827500",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(130, 117, 0, 1)",
+        "hex": "#827500",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/warning",
+      "kind": "family",
+      "label": "Warning",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 5,
+      "role": "text",
+      "family": "warning"
+    },
+    {
+      "id": "token:color-text-warning",
+      "kind": "token",
+      "label": "text-warning",
+      "parentId": "family:text/warning",
+      "depth": 3,
+      "role": "text",
+      "family": "warning",
+      "cssVar": "--p-color-text-warning",
+      "tokenName": "color-text-warning",
+      "light": {
+        "rgba": "rgba(94, 66, 0, 1)",
+        "hex": "#5e4200",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(94, 66, 0, 1)",
+        "hex": "#5e4200",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-warning-active",
+      "kind": "token",
+      "label": "text-warning-active",
+      "parentId": "family:text/warning",
+      "depth": 3,
+      "role": "text",
+      "family": "warning",
+      "cssVar": "--p-color-text-warning-active",
+      "tokenName": "color-text-warning-active",
+      "light": {
+        "rgba": "rgba(37, 26, 0, 1)",
+        "hex": "#251a00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(37, 26, 0, 1)",
+        "hex": "#251a00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-warning-hover",
+      "kind": "token",
+      "label": "text-warning-hover",
+      "parentId": "family:text/warning",
+      "depth": 3,
+      "role": "text",
+      "family": "warning",
+      "cssVar": "--p-color-text-warning-hover",
+      "tokenName": "color-text-warning-hover",
+      "light": {
+        "rgba": "rgba(65, 45, 0, 1)",
+        "hex": "#412d00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(65, 45, 0, 1)",
+        "hex": "#412d00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-warning-on-bg-fill",
+      "kind": "token",
+      "label": "text-warning-on-bg-fill",
+      "parentId": "family:text/warning",
+      "depth": 3,
+      "role": "text",
+      "family": "warning",
+      "cssVar": "--p-color-text-warning-on-bg-fill",
+      "tokenName": "color-text-warning-on-bg-fill",
+      "light": {
+        "rgba": "rgba(37, 26, 0, 1)",
+        "hex": "#251a00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(37, 26, 0, 1)",
+        "hex": "#251a00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-warning-secondary",
+      "kind": "token",
+      "label": "text-warning-secondary",
+      "parentId": "family:text/warning",
+      "depth": 3,
+      "role": "text",
+      "family": "warning",
+      "cssVar": "--p-color-text-warning-secondary",
+      "tokenName": "color-text-warning-secondary",
+      "light": {
+        "rgba": "rgba(149, 111, 0, 1)",
+        "hex": "#956f00",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(149, 111, 0, 1)",
+        "hex": "#956f00",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/critical",
+      "kind": "family",
+      "label": "Critical",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 5,
+      "role": "text",
+      "family": "critical"
+    },
+    {
+      "id": "token:color-text-critical",
+      "kind": "token",
+      "label": "text-critical",
+      "parentId": "family:text/critical",
+      "depth": 3,
+      "role": "text",
+      "family": "critical",
+      "cssVar": "--p-color-text-critical",
+      "tokenName": "color-text-critical",
+      "light": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(142, 11, 33, 1)",
+        "hex": "#8e0b21",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-critical-active",
+      "kind": "token",
+      "label": "text-critical-active",
+      "parentId": "family:text/critical",
+      "depth": 3,
+      "role": "text",
+      "family": "critical",
+      "cssVar": "--p-color-text-critical-active",
+      "tokenName": "color-text-critical-active",
+      "light": {
+        "rgba": "rgba(47, 4, 11, 1)",
+        "hex": "#2f040b",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(47, 4, 11, 1)",
+        "hex": "#2f040b",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-critical-hover",
+      "kind": "token",
+      "label": "text-critical-hover",
+      "parentId": "family:text/critical",
+      "depth": 3,
+      "role": "text",
+      "family": "critical",
+      "cssVar": "--p-color-text-critical-hover",
+      "tokenName": "color-text-critical-hover",
+      "light": {
+        "rgba": "rgba(95, 7, 22, 1)",
+        "hex": "#5f0716",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(95, 7, 22, 1)",
+        "hex": "#5f0716",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-critical-on-bg-fill",
+      "kind": "token",
+      "label": "text-critical-on-bg-fill",
+      "parentId": "family:text/critical",
+      "depth": 3,
+      "role": "text",
+      "family": "critical",
+      "cssVar": "--p-color-text-critical-on-bg-fill",
+      "tokenName": "color-text-critical-on-bg-fill",
+      "light": {
+        "rgba": "rgba(255, 250, 251, 1)",
+        "hex": "#fffafb",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 250, 251, 1)",
+        "hex": "#fffafb",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-critical-secondary",
+      "kind": "token",
+      "label": "text-critical-secondary",
+      "parentId": "family:text/critical",
+      "depth": 3,
+      "role": "text",
+      "family": "critical",
+      "cssVar": "--p-color-text-critical-secondary",
+      "tokenName": "color-text-critical-secondary",
+      "light": {
+        "rgba": "rgba(199, 10, 36, 1)",
+        "hex": "#c70a24",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(199, 10, 36, 1)",
+        "hex": "#c70a24",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/emphasis",
+      "kind": "family",
+      "label": "Emphasis",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 6,
+      "role": "text",
+      "family": "emphasis"
+    },
+    {
+      "id": "token:color-text-emphasis",
+      "kind": "token",
+      "label": "text-emphasis",
+      "parentId": "family:text/emphasis",
+      "depth": 3,
+      "role": "text",
+      "family": "emphasis",
+      "cssVar": "--p-color-text-emphasis",
+      "tokenName": "color-text-emphasis",
+      "light": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-emphasis-active",
+      "kind": "token",
+      "label": "text-emphasis-active",
+      "parentId": "family:text/emphasis",
+      "depth": 3,
+      "role": "text",
+      "family": "emphasis",
+      "cssVar": "--p-color-text-emphasis-active",
+      "tokenName": "color-text-emphasis-active",
+      "light": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-emphasis-hover",
+      "kind": "token",
+      "label": "text-emphasis-hover",
+      "parentId": "family:text/emphasis",
+      "depth": 3,
+      "role": "text",
+      "family": "emphasis",
+      "cssVar": "--p-color-text-emphasis-hover",
+      "tokenName": "color-text-emphasis-hover",
+      "light": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-emphasis-on-bg-fill",
+      "kind": "token",
+      "label": "text-emphasis-on-bg-fill",
+      "parentId": "family:text/emphasis",
+      "depth": 3,
+      "role": "text",
+      "family": "emphasis",
+      "cssVar": "--p-color-text-emphasis-on-bg-fill",
+      "tokenName": "color-text-emphasis-on-bg-fill",
+      "light": {
+        "rgba": "rgba(252, 253, 255, 1)",
+        "hex": "#fcfdff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(252, 253, 255, 1)",
+        "hex": "#fcfdff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-emphasis-on-bg-fill-active",
+      "kind": "token",
+      "label": "text-emphasis-on-bg-fill-active",
+      "parentId": "family:text/emphasis",
+      "depth": 3,
+      "role": "text",
+      "family": "emphasis",
+      "cssVar": "--p-color-text-emphasis-on-bg-fill-active",
+      "tokenName": "color-text-emphasis-on-bg-fill-active",
+      "light": {
+        "rgba": "rgba(213, 220, 255, 1)",
+        "hex": "#d5dcff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(213, 220, 255, 1)",
+        "hex": "#d5dcff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-emphasis-on-bg-fill-hover",
+      "kind": "token",
+      "label": "text-emphasis-on-bg-fill-hover",
+      "parentId": "family:text/emphasis",
+      "depth": 3,
+      "role": "text",
+      "family": "emphasis",
+      "cssVar": "--p-color-text-emphasis-on-bg-fill-hover",
+      "tokenName": "color-text-emphasis-on-bg-fill-hover",
+      "light": {
+        "rgba": "rgba(226, 231, 255, 1)",
+        "hex": "#e2e7ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(226, 231, 255, 1)",
+        "hex": "#e2e7ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/magic",
+      "kind": "family",
+      "label": "Magic",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 3,
+      "role": "text",
+      "family": "magic"
+    },
+    {
+      "id": "token:color-text-magic",
+      "kind": "token",
+      "label": "text-magic",
+      "parentId": "family:text/magic",
+      "depth": 3,
+      "role": "text",
+      "family": "magic",
+      "cssVar": "--p-color-text-magic",
+      "tokenName": "color-text-magic",
+      "light": {
+        "rgba": "rgba(87, 0, 209, 1)",
+        "hex": "#5700d1",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(87, 0, 209, 1)",
+        "hex": "#5700d1",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-magic-on-bg-fill",
+      "kind": "token",
+      "label": "text-magic-on-bg-fill",
+      "parentId": "family:text/magic",
+      "depth": 3,
+      "role": "text",
+      "family": "magic",
+      "cssVar": "--p-color-text-magic-on-bg-fill",
+      "tokenName": "color-text-magic-on-bg-fill",
+      "light": {
+        "rgba": "rgba(253, 253, 255, 1)",
+        "hex": "#fdfdff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(253, 253, 255, 1)",
+        "hex": "#fdfdff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-magic-secondary",
+      "kind": "token",
+      "label": "text-magic-secondary",
+      "parentId": "family:text/magic",
+      "depth": 3,
+      "role": "text",
+      "family": "magic",
+      "cssVar": "--p-color-text-magic-secondary",
+      "tokenName": "color-text-magic-secondary",
+      "light": {
+        "rgba": "rgba(113, 38, 255, 1)",
+        "hex": "#7126ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(113, 38, 255, 1)",
+        "hex": "#7126ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/inverse",
+      "kind": "family",
+      "label": "Inverse",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 3,
+      "role": "text",
+      "family": "inverse"
+    },
+    {
+      "id": "token:color-text-inverse",
+      "kind": "token",
+      "label": "text-inverse",
+      "parentId": "family:text/inverse",
+      "depth": 3,
+      "role": "text",
+      "family": "inverse",
+      "cssVar": "--p-color-text-inverse",
+      "tokenName": "color-text-inverse",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-inverse-secondary",
+      "kind": "token",
+      "label": "text-inverse-secondary",
+      "parentId": "family:text/inverse",
+      "depth": 3,
+      "role": "text",
+      "family": "inverse",
+      "cssVar": "--p-color-text-inverse-secondary",
+      "tokenName": "color-text-inverse-secondary",
+      "light": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-link-inverse",
+      "kind": "token",
+      "label": "text-link-inverse",
+      "parentId": "family:text/inverse",
+      "depth": 3,
+      "role": "text",
+      "family": "inverse",
+      "cssVar": "--p-color-text-link-inverse",
+      "tokenName": "color-text-link-inverse",
+      "light": {
+        "rgba": "rgba(197, 208, 255, 1)",
+        "hex": "#c5d0ff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(197, 208, 255, 1)",
+        "hex": "#c5d0ff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/link",
+      "kind": "family",
+      "label": "Link",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 3,
+      "role": "text",
+      "family": "link"
+    },
+    {
+      "id": "token:color-text-link",
+      "kind": "token",
+      "label": "text-link",
+      "parentId": "family:text/link",
+      "depth": 3,
+      "role": "text",
+      "family": "link",
+      "cssVar": "--p-color-text-link",
+      "tokenName": "color-text-link",
+      "light": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 91, 211, 1)",
+        "hex": "#005bd3",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-link-active",
+      "kind": "token",
+      "label": "text-link-active",
+      "parentId": "family:text/link",
+      "depth": 3,
+      "role": "text",
+      "family": "link",
+      "cssVar": "--p-color-text-link-active",
+      "tokenName": "color-text-link-active",
+      "light": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 46, 106, 1)",
+        "hex": "#002e6a",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-text-link-hover",
+      "kind": "token",
+      "label": "text-link-hover",
+      "parentId": "family:text/link",
+      "depth": 3,
+      "role": "text",
+      "family": "link",
+      "cssVar": "--p-color-text-link-hover",
+      "tokenName": "color-text-link-hover",
+      "light": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(0, 66, 153, 1)",
+        "hex": "#004299",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "family:text/secondary",
+      "kind": "family",
+      "label": "Secondary",
+      "parentId": "role:text",
+      "depth": 2,
+      "childCount": 1,
+      "role": "text",
+      "family": "secondary"
+    },
+    {
+      "id": "token:color-text-secondary",
+      "kind": "token",
+      "label": "text-secondary",
+      "parentId": "family:text/secondary",
+      "depth": 3,
+      "role": "text",
+      "family": "secondary",
+      "cssVar": "--p-color-text-secondary",
+      "tokenName": "color-text-secondary",
+      "light": {
+        "rgba": "rgba(97, 97, 97, 1)",
+        "hex": "#616161",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(181, 181, 181, 1)",
+        "hex": "#b5b5b5",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "role:tooltip",
+      "kind": "role",
+      "label": "Tooltip",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 2,
+      "role": "tooltip"
+    },
+    {
+      "id": "family:tooltip/base",
+      "kind": "family",
+      "label": "Base",
+      "parentId": "role:tooltip",
+      "depth": 2,
+      "childCount": 2,
+      "role": "tooltip",
+      "family": "base"
+    },
+    {
+      "id": "token:color-tooltip-tail-down-border",
+      "kind": "token",
+      "label": "tooltip-tail-down-border",
+      "parentId": "family:tooltip/base",
+      "depth": 3,
+      "role": "tooltip",
+      "family": "base",
+      "cssVar": "--p-color-tooltip-tail-down-border",
+      "tokenName": "color-tooltip-tail-down-border",
+      "light": {
+        "rgba": "rgba(212, 212, 212, 1)",
+        "hex": "#d4d4d4",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(60, 60, 60, 1)",
+        "hex": "#3c3c3c",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "token:color-tooltip-tail-up-border",
+      "kind": "token",
+      "label": "tooltip-tail-up-border",
+      "parentId": "family:tooltip/base",
+      "depth": 3,
+      "role": "tooltip",
+      "family": "base",
+      "cssVar": "--p-color-tooltip-tail-up-border",
+      "tokenName": "color-tooltip-tail-up-border",
+      "light": {
+        "rgba": "rgba(227, 227, 227, 1)",
+        "hex": "#e3e3e3",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(71, 71, 71, 1)",
+        "hex": "#474747",
+        "alpha": 1
+      },
+      "darkOverridden": true
+    },
+    {
+      "id": "role:video",
+      "kind": "role",
+      "label": "Video",
+      "parentId": "root",
+      "depth": 1,
+      "childCount": 3,
+      "role": "video"
+    },
+    {
+      "id": "family:video/fill",
+      "kind": "family",
+      "label": "Fill",
+      "parentId": "role:video",
+      "depth": 2,
+      "childCount": 3,
+      "role": "video",
+      "family": "fill"
+    },
+    {
+      "id": "token:color-video-thumbnail-play-button-bg-fill",
+      "kind": "token",
+      "label": "video-thumbnail-play-button-bg-fill",
+      "parentId": "family:video/fill",
+      "depth": 3,
+      "role": "video",
+      "family": "fill",
+      "cssVar": "--p-color-video-thumbnail-play-button-bg-fill",
+      "tokenName": "color-video-thumbnail-play-button-bg-fill",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.71)",
+        "hex": "#000000",
+        "alpha": 0.71
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.71)",
+        "hex": "#000000",
+        "alpha": 0.71
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-video-thumbnail-play-button-bg-fill-hover",
+      "kind": "token",
+      "label": "video-thumbnail-play-button-bg-fill-hover",
+      "parentId": "family:video/fill",
+      "depth": 3,
+      "role": "video",
+      "family": "fill",
+      "cssVar": "--p-color-video-thumbnail-play-button-bg-fill-hover",
+      "tokenName": "color-video-thumbnail-play-button-bg-fill-hover",
+      "light": {
+        "rgba": "rgba(0, 0, 0, 0.81)",
+        "hex": "#000000",
+        "alpha": 0.81
+      },
+      "dark": {
+        "rgba": "rgba(0, 0, 0, 0.81)",
+        "hex": "#000000",
+        "alpha": 0.81
+      },
+      "darkOverridden": false
+    },
+    {
+      "id": "token:color-video-thumbnail-play-button-text-on-bg-fill",
+      "kind": "token",
+      "label": "video-thumbnail-play-button-text-on-bg-fill",
+      "parentId": "family:video/fill",
+      "depth": 3,
+      "role": "video",
+      "family": "fill",
+      "cssVar": "--p-color-video-thumbnail-play-button-text-on-bg-fill",
+      "tokenName": "color-video-thumbnail-play-button-text-on-bg-fill",
+      "light": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "dark": {
+        "rgba": "rgba(255, 255, 255, 1)",
+        "hex": "#ffffff",
+        "alpha": 1
+      },
+      "darkOverridden": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "root__role:avatar",
+      "source": "root",
+      "target": "role:avatar"
+    },
+    {
+      "id": "role:avatar__family:avatar/fill",
+      "source": "role:avatar",
+      "target": "family:avatar/fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-five-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-five-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-five-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-five-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-four-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-four-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-four-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-four-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-one-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-one-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-one-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-one-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-seven-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-seven-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-seven-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-seven-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-six-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-six-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-six-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-six-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-three-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-three-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-three-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-three-text-on-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-two-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-two-bg-fill"
+    },
+    {
+      "id": "family:avatar/fill__token:color-avatar-two-text-on-bg-fill",
+      "source": "family:avatar/fill",
+      "target": "token:color-avatar-two-text-on-bg-fill"
+    },
+    {
+      "id": "root__role:backdrop",
+      "source": "root",
+      "target": "role:backdrop"
+    },
+    {
+      "id": "role:backdrop__family:backdrop/base",
+      "source": "role:backdrop",
+      "target": "family:backdrop/base"
+    },
+    {
+      "id": "family:backdrop/base__token:color-backdrop-bg",
+      "source": "family:backdrop/base",
+      "target": "token:color-backdrop-bg"
+    },
+    {
+      "id": "root__role:bg",
+      "source": "root",
+      "target": "role:bg"
+    },
+    {
+      "id": "role:bg__family:bg/base",
+      "source": "role:bg",
+      "target": "family:bg/base"
+    },
+    {
+      "id": "family:bg/base__token:color-bg",
+      "source": "family:bg/base",
+      "target": "token:color-bg"
+    },
+    {
+      "id": "role:bg__family:bg/surface",
+      "source": "role:bg",
+      "target": "family:bg/surface"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-active",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-active"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-disabled",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-disabled"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-hover",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-hover"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-secondary",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-secondary"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-secondary-active",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-secondary-active"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-secondary-hover",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-secondary-hover"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-secondary-selected",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-secondary-selected"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-selected",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-selected"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-tertiary",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-tertiary"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-tertiary-active",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-tertiary-active"
+    },
+    {
+      "id": "family:bg/surface__token:color-bg-surface-tertiary-hover",
+      "source": "family:bg/surface",
+      "target": "token:color-bg-surface-tertiary-hover"
+    },
+    {
+      "id": "role:bg__family:bg/fill",
+      "source": "role:bg",
+      "target": "family:bg/fill"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-active",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-active"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-disabled",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-disabled"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-hover",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-hover"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-secondary",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-secondary"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-secondary-active",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-secondary-active"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-secondary-hover",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-secondary-hover"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-secondary-selected",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-secondary-selected"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-selected",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-selected"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-tertiary",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-tertiary"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-tertiary-active",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-tertiary-active"
+    },
+    {
+      "id": "family:bg/fill__token:color-bg-fill-tertiary-hover",
+      "source": "family:bg/fill",
+      "target": "token:color-bg-fill-tertiary-hover"
+    },
+    {
+      "id": "role:bg__family:bg/brand",
+      "source": "role:bg",
+      "target": "family:bg/brand"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-fill-brand",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-fill-brand"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-fill-brand-active",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-fill-brand-active"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-fill-brand-disabled",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-fill-brand-disabled"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-fill-brand-hover",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-fill-brand-hover"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-fill-brand-selected",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-fill-brand-selected"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-surface-brand",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-surface-brand"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-surface-brand-active",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-surface-brand-active"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-surface-brand-hover",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-surface-brand-hover"
+    },
+    {
+      "id": "family:bg/brand__token:color-bg-surface-brand-selected",
+      "source": "family:bg/brand",
+      "target": "token:color-bg-surface-brand-selected"
+    },
+    {
+      "id": "role:bg__family:bg/success",
+      "source": "role:bg",
+      "target": "family:bg/success"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-fill-success",
+      "source": "family:bg/success",
+      "target": "token:color-bg-fill-success"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-fill-success-active",
+      "source": "family:bg/success",
+      "target": "token:color-bg-fill-success-active"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-fill-success-hover",
+      "source": "family:bg/success",
+      "target": "token:color-bg-fill-success-hover"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-fill-success-secondary",
+      "source": "family:bg/success",
+      "target": "token:color-bg-fill-success-secondary"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-surface-success",
+      "source": "family:bg/success",
+      "target": "token:color-bg-surface-success"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-surface-success-active",
+      "source": "family:bg/success",
+      "target": "token:color-bg-surface-success-active"
+    },
+    {
+      "id": "family:bg/success__token:color-bg-surface-success-hover",
+      "source": "family:bg/success",
+      "target": "token:color-bg-surface-success-hover"
+    },
+    {
+      "id": "role:bg__family:bg/info",
+      "source": "role:bg",
+      "target": "family:bg/info"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-fill-info",
+      "source": "family:bg/info",
+      "target": "token:color-bg-fill-info"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-fill-info-active",
+      "source": "family:bg/info",
+      "target": "token:color-bg-fill-info-active"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-fill-info-hover",
+      "source": "family:bg/info",
+      "target": "token:color-bg-fill-info-hover"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-fill-info-secondary",
+      "source": "family:bg/info",
+      "target": "token:color-bg-fill-info-secondary"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-surface-info",
+      "source": "family:bg/info",
+      "target": "token:color-bg-surface-info"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-surface-info-active",
+      "source": "family:bg/info",
+      "target": "token:color-bg-surface-info-active"
+    },
+    {
+      "id": "family:bg/info__token:color-bg-surface-info-hover",
+      "source": "family:bg/info",
+      "target": "token:color-bg-surface-info-hover"
+    },
+    {
+      "id": "role:bg__family:bg/caution",
+      "source": "role:bg",
+      "target": "family:bg/caution"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-fill-caution",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-fill-caution"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-fill-caution-active",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-fill-caution-active"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-fill-caution-hover",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-fill-caution-hover"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-fill-caution-secondary",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-fill-caution-secondary"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-surface-caution",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-surface-caution"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-surface-caution-active",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-surface-caution-active"
+    },
+    {
+      "id": "family:bg/caution__token:color-bg-surface-caution-hover",
+      "source": "family:bg/caution",
+      "target": "token:color-bg-surface-caution-hover"
+    },
+    {
+      "id": "role:bg__family:bg/warning",
+      "source": "role:bg",
+      "target": "family:bg/warning"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-fill-warning",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-fill-warning"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-fill-warning-active",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-fill-warning-active"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-fill-warning-hover",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-fill-warning-hover"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-fill-warning-secondary",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-fill-warning-secondary"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-surface-warning",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-surface-warning"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-surface-warning-active",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-surface-warning-active"
+    },
+    {
+      "id": "family:bg/warning__token:color-bg-surface-warning-hover",
+      "source": "family:bg/warning",
+      "target": "token:color-bg-surface-warning-hover"
+    },
+    {
+      "id": "role:bg__family:bg/critical",
+      "source": "role:bg",
+      "target": "family:bg/critical"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-fill-critical",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-fill-critical"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-fill-critical-active",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-fill-critical-active"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-fill-critical-hover",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-fill-critical-hover"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-fill-critical-secondary",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-fill-critical-secondary"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-fill-critical-selected",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-fill-critical-selected"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-surface-critical",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-surface-critical"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-surface-critical-active",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-surface-critical-active"
+    },
+    {
+      "id": "family:bg/critical__token:color-bg-surface-critical-hover",
+      "source": "family:bg/critical",
+      "target": "token:color-bg-surface-critical-hover"
+    },
+    {
+      "id": "role:bg__family:bg/emphasis",
+      "source": "role:bg",
+      "target": "family:bg/emphasis"
+    },
+    {
+      "id": "family:bg/emphasis__token:color-bg-fill-emphasis",
+      "source": "family:bg/emphasis",
+      "target": "token:color-bg-fill-emphasis"
+    },
+    {
+      "id": "family:bg/emphasis__token:color-bg-fill-emphasis-active",
+      "source": "family:bg/emphasis",
+      "target": "token:color-bg-fill-emphasis-active"
+    },
+    {
+      "id": "family:bg/emphasis__token:color-bg-fill-emphasis-hover",
+      "source": "family:bg/emphasis",
+      "target": "token:color-bg-fill-emphasis-hover"
+    },
+    {
+      "id": "family:bg/emphasis__token:color-bg-surface-emphasis",
+      "source": "family:bg/emphasis",
+      "target": "token:color-bg-surface-emphasis"
+    },
+    {
+      "id": "family:bg/emphasis__token:color-bg-surface-emphasis-active",
+      "source": "family:bg/emphasis",
+      "target": "token:color-bg-surface-emphasis-active"
+    },
+    {
+      "id": "family:bg/emphasis__token:color-bg-surface-emphasis-hover",
+      "source": "family:bg/emphasis",
+      "target": "token:color-bg-surface-emphasis-hover"
+    },
+    {
+      "id": "role:bg__family:bg/magic",
+      "source": "role:bg",
+      "target": "family:bg/magic"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-fill-magic",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-fill-magic"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-fill-magic-secondary",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-fill-magic-secondary"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-fill-magic-secondary-active",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-fill-magic-secondary-active"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-fill-magic-secondary-hover",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-fill-magic-secondary-hover"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-surface-magic",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-surface-magic"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-surface-magic-active",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-surface-magic-active"
+    },
+    {
+      "id": "family:bg/magic__token:color-bg-surface-magic-hover",
+      "source": "family:bg/magic",
+      "target": "token:color-bg-surface-magic-hover"
+    },
+    {
+      "id": "role:bg__family:bg/inverse",
+      "source": "role:bg",
+      "target": "family:bg/inverse"
+    },
+    {
+      "id": "family:bg/inverse__token:color-bg-fill-inverse",
+      "source": "family:bg/inverse",
+      "target": "token:color-bg-fill-inverse"
+    },
+    {
+      "id": "family:bg/inverse__token:color-bg-fill-inverse-active",
+      "source": "family:bg/inverse",
+      "target": "token:color-bg-fill-inverse-active"
+    },
+    {
+      "id": "family:bg/inverse__token:color-bg-fill-inverse-hover",
+      "source": "family:bg/inverse",
+      "target": "token:color-bg-fill-inverse-hover"
+    },
+    {
+      "id": "family:bg/inverse__token:color-bg-inverse",
+      "source": "family:bg/inverse",
+      "target": "token:color-bg-inverse"
+    },
+    {
+      "id": "family:bg/inverse__token:color-bg-surface-inverse",
+      "source": "family:bg/inverse",
+      "target": "token:color-bg-surface-inverse"
+    },
+    {
+      "id": "role:bg__family:bg/transparent",
+      "source": "role:bg",
+      "target": "family:bg/transparent"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent-active",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent-active"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent-hover",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent-hover"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent-secondary",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent-secondary"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent-secondary-active",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent-secondary-active"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent-secondary-hover",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent-secondary-hover"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-fill-transparent-selected",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-fill-transparent-selected"
+    },
+    {
+      "id": "family:bg/transparent__token:color-bg-surface-transparent",
+      "source": "family:bg/transparent",
+      "target": "token:color-bg-surface-transparent"
+    },
+    {
+      "id": "root__role:border",
+      "source": "root",
+      "target": "role:border"
+    },
+    {
+      "id": "role:border__family:border/base",
+      "source": "role:border",
+      "target": "family:border/base"
+    },
+    {
+      "id": "family:border/base__token:color-border",
+      "source": "family:border/base",
+      "target": "token:color-border"
+    },
+    {
+      "id": "family:border/base__token:color-border-disabled",
+      "source": "family:border/base",
+      "target": "token:color-border-disabled"
+    },
+    {
+      "id": "family:border/base__token:color-border-hover",
+      "source": "family:border/base",
+      "target": "token:color-border-hover"
+    },
+    {
+      "id": "role:border__family:border/brand",
+      "source": "role:border",
+      "target": "family:border/brand"
+    },
+    {
+      "id": "family:border/brand__token:color-border-brand",
+      "source": "family:border/brand",
+      "target": "token:color-border-brand"
+    },
+    {
+      "id": "role:border__family:border/success",
+      "source": "role:border",
+      "target": "family:border/success"
+    },
+    {
+      "id": "family:border/success__token:color-border-success",
+      "source": "family:border/success",
+      "target": "token:color-border-success"
+    },
+    {
+      "id": "role:border__family:border/info",
+      "source": "role:border",
+      "target": "family:border/info"
+    },
+    {
+      "id": "family:border/info__token:color-border-info",
+      "source": "family:border/info",
+      "target": "token:color-border-info"
+    },
+    {
+      "id": "role:border__family:border/caution",
+      "source": "role:border",
+      "target": "family:border/caution"
+    },
+    {
+      "id": "family:border/caution__token:color-border-caution",
+      "source": "family:border/caution",
+      "target": "token:color-border-caution"
+    },
+    {
+      "id": "role:border__family:border/warning",
+      "source": "role:border",
+      "target": "family:border/warning"
+    },
+    {
+      "id": "family:border/warning__token:color-border-warning",
+      "source": "family:border/warning",
+      "target": "token:color-border-warning"
+    },
+    {
+      "id": "role:border__family:border/critical",
+      "source": "role:border",
+      "target": "family:border/critical"
+    },
+    {
+      "id": "family:border/critical__token:color-border-critical",
+      "source": "family:border/critical",
+      "target": "token:color-border-critical"
+    },
+    {
+      "id": "family:border/critical__token:color-border-critical-secondary",
+      "source": "family:border/critical",
+      "target": "token:color-border-critical-secondary"
+    },
+    {
+      "id": "role:border__family:border/emphasis",
+      "source": "role:border",
+      "target": "family:border/emphasis"
+    },
+    {
+      "id": "family:border/emphasis__token:color-border-emphasis",
+      "source": "family:border/emphasis",
+      "target": "token:color-border-emphasis"
+    },
+    {
+      "id": "family:border/emphasis__token:color-border-emphasis-active",
+      "source": "family:border/emphasis",
+      "target": "token:color-border-emphasis-active"
+    },
+    {
+      "id": "family:border/emphasis__token:color-border-emphasis-hover",
+      "source": "family:border/emphasis",
+      "target": "token:color-border-emphasis-hover"
+    },
+    {
+      "id": "role:border__family:border/magic",
+      "source": "role:border",
+      "target": "family:border/magic"
+    },
+    {
+      "id": "family:border/magic__token:color-border-magic",
+      "source": "family:border/magic",
+      "target": "token:color-border-magic"
+    },
+    {
+      "id": "family:border/magic__token:color-border-magic-secondary",
+      "source": "family:border/magic",
+      "target": "token:color-border-magic-secondary"
+    },
+    {
+      "id": "family:border/magic__token:color-border-magic-secondary-hover",
+      "source": "family:border/magic",
+      "target": "token:color-border-magic-secondary-hover"
+    },
+    {
+      "id": "role:border__family:border/inverse",
+      "source": "role:border",
+      "target": "family:border/inverse"
+    },
+    {
+      "id": "family:border/inverse__token:color-border-inverse",
+      "source": "family:border/inverse",
+      "target": "token:color-border-inverse"
+    },
+    {
+      "id": "family:border/inverse__token:color-border-inverse-active",
+      "source": "family:border/inverse",
+      "target": "token:color-border-inverse-active"
+    },
+    {
+      "id": "family:border/inverse__token:color-border-inverse-hover",
+      "source": "family:border/inverse",
+      "target": "token:color-border-inverse-hover"
+    },
+    {
+      "id": "role:border__family:border/focus",
+      "source": "role:border",
+      "target": "family:border/focus"
+    },
+    {
+      "id": "family:border/focus__token:color-border-focus",
+      "source": "family:border/focus",
+      "target": "token:color-border-focus"
+    },
+    {
+      "id": "role:border__family:border/secondary",
+      "source": "role:border",
+      "target": "family:border/secondary"
+    },
+    {
+      "id": "family:border/secondary__token:color-border-secondary",
+      "source": "family:border/secondary",
+      "target": "token:color-border-secondary"
+    },
+    {
+      "id": "role:border__family:border/tertiary",
+      "source": "role:border",
+      "target": "family:border/tertiary"
+    },
+    {
+      "id": "family:border/tertiary__token:color-border-tertiary",
+      "source": "family:border/tertiary",
+      "target": "token:color-border-tertiary"
+    },
+    {
+      "id": "root__role:checkbox",
+      "source": "root",
+      "target": "role:checkbox"
+    },
+    {
+      "id": "role:checkbox__family:checkbox/base",
+      "source": "role:checkbox",
+      "target": "family:checkbox/base"
+    },
+    {
+      "id": "family:checkbox/base__token:color-checkbox-icon-disabled",
+      "source": "family:checkbox/base",
+      "target": "token:color-checkbox-icon-disabled"
+    },
+    {
+      "id": "role:checkbox__family:checkbox/surface",
+      "source": "role:checkbox",
+      "target": "family:checkbox/surface"
+    },
+    {
+      "id": "family:checkbox/surface__token:color-checkbox-bg-surface-disabled",
+      "source": "family:checkbox/surface",
+      "target": "token:color-checkbox-bg-surface-disabled"
+    },
+    {
+      "id": "root__role:icon",
+      "source": "root",
+      "target": "role:icon"
+    },
+    {
+      "id": "role:icon__family:icon/base",
+      "source": "role:icon",
+      "target": "family:icon/base"
+    },
+    {
+      "id": "family:icon/base__token:color-icon",
+      "source": "family:icon/base",
+      "target": "token:color-icon"
+    },
+    {
+      "id": "family:icon/base__token:color-icon-active",
+      "source": "family:icon/base",
+      "target": "token:color-icon-active"
+    },
+    {
+      "id": "family:icon/base__token:color-icon-disabled",
+      "source": "family:icon/base",
+      "target": "token:color-icon-disabled"
+    },
+    {
+      "id": "family:icon/base__token:color-icon-hover",
+      "source": "family:icon/base",
+      "target": "token:color-icon-hover"
+    },
+    {
+      "id": "role:icon__family:icon/brand",
+      "source": "role:icon",
+      "target": "family:icon/brand"
+    },
+    {
+      "id": "family:icon/brand__token:color-icon-brand",
+      "source": "family:icon/brand",
+      "target": "token:color-icon-brand"
+    },
+    {
+      "id": "role:icon__family:icon/success",
+      "source": "role:icon",
+      "target": "family:icon/success"
+    },
+    {
+      "id": "family:icon/success__token:color-icon-success",
+      "source": "family:icon/success",
+      "target": "token:color-icon-success"
+    },
+    {
+      "id": "role:icon__family:icon/info",
+      "source": "role:icon",
+      "target": "family:icon/info"
+    },
+    {
+      "id": "family:icon/info__token:color-icon-info",
+      "source": "family:icon/info",
+      "target": "token:color-icon-info"
+    },
+    {
+      "id": "role:icon__family:icon/caution",
+      "source": "role:icon",
+      "target": "family:icon/caution"
+    },
+    {
+      "id": "family:icon/caution__token:color-icon-caution",
+      "source": "family:icon/caution",
+      "target": "token:color-icon-caution"
+    },
+    {
+      "id": "role:icon__family:icon/warning",
+      "source": "role:icon",
+      "target": "family:icon/warning"
+    },
+    {
+      "id": "family:icon/warning__token:color-icon-warning",
+      "source": "family:icon/warning",
+      "target": "token:color-icon-warning"
+    },
+    {
+      "id": "role:icon__family:icon/critical",
+      "source": "role:icon",
+      "target": "family:icon/critical"
+    },
+    {
+      "id": "family:icon/critical__token:color-icon-critical",
+      "source": "family:icon/critical",
+      "target": "token:color-icon-critical"
+    },
+    {
+      "id": "role:icon__family:icon/emphasis",
+      "source": "role:icon",
+      "target": "family:icon/emphasis"
+    },
+    {
+      "id": "family:icon/emphasis__token:color-icon-emphasis",
+      "source": "family:icon/emphasis",
+      "target": "token:color-icon-emphasis"
+    },
+    {
+      "id": "family:icon/emphasis__token:color-icon-emphasis-active",
+      "source": "family:icon/emphasis",
+      "target": "token:color-icon-emphasis-active"
+    },
+    {
+      "id": "family:icon/emphasis__token:color-icon-emphasis-hover",
+      "source": "family:icon/emphasis",
+      "target": "token:color-icon-emphasis-hover"
+    },
+    {
+      "id": "role:icon__family:icon/magic",
+      "source": "role:icon",
+      "target": "family:icon/magic"
+    },
+    {
+      "id": "family:icon/magic__token:color-icon-magic",
+      "source": "family:icon/magic",
+      "target": "token:color-icon-magic"
+    },
+    {
+      "id": "role:icon__family:icon/inverse",
+      "source": "role:icon",
+      "target": "family:icon/inverse"
+    },
+    {
+      "id": "family:icon/inverse__token:color-icon-inverse",
+      "source": "family:icon/inverse",
+      "target": "token:color-icon-inverse"
+    },
+    {
+      "id": "role:icon__family:icon/secondary",
+      "source": "role:icon",
+      "target": "family:icon/secondary"
+    },
+    {
+      "id": "family:icon/secondary__token:color-icon-secondary",
+      "source": "family:icon/secondary",
+      "target": "token:color-icon-secondary"
+    },
+    {
+      "id": "family:icon/secondary__token:color-icon-secondary-active",
+      "source": "family:icon/secondary",
+      "target": "token:color-icon-secondary-active"
+    },
+    {
+      "id": "family:icon/secondary__token:color-icon-secondary-hover",
+      "source": "family:icon/secondary",
+      "target": "token:color-icon-secondary-hover"
+    },
+    {
+      "id": "root__role:input",
+      "source": "root",
+      "target": "role:input"
+    },
+    {
+      "id": "role:input__family:input/base",
+      "source": "role:input",
+      "target": "family:input/base"
+    },
+    {
+      "id": "family:input/base__token:color-input-border",
+      "source": "family:input/base",
+      "target": "token:color-input-border"
+    },
+    {
+      "id": "family:input/base__token:color-input-border-active",
+      "source": "family:input/base",
+      "target": "token:color-input-border-active"
+    },
+    {
+      "id": "family:input/base__token:color-input-border-hover",
+      "source": "family:input/base",
+      "target": "token:color-input-border-hover"
+    },
+    {
+      "id": "role:input__family:input/surface",
+      "source": "role:input",
+      "target": "family:input/surface"
+    },
+    {
+      "id": "family:input/surface__token:color-input-bg-surface",
+      "source": "family:input/surface",
+      "target": "token:color-input-bg-surface"
+    },
+    {
+      "id": "family:input/surface__token:color-input-bg-surface-active",
+      "source": "family:input/surface",
+      "target": "token:color-input-bg-surface-active"
+    },
+    {
+      "id": "family:input/surface__token:color-input-bg-surface-hover",
+      "source": "family:input/surface",
+      "target": "token:color-input-bg-surface-hover"
+    },
+    {
+      "id": "root__role:nav",
+      "source": "root",
+      "target": "role:nav"
+    },
+    {
+      "id": "role:nav__family:nav/base",
+      "source": "role:nav",
+      "target": "family:nav/base"
+    },
+    {
+      "id": "family:nav/base__token:color-nav-bg",
+      "source": "family:nav/base",
+      "target": "token:color-nav-bg"
+    },
+    {
+      "id": "role:nav__family:nav/surface",
+      "source": "role:nav",
+      "target": "family:nav/surface"
+    },
+    {
+      "id": "family:nav/surface__token:color-nav-bg-surface",
+      "source": "family:nav/surface",
+      "target": "token:color-nav-bg-surface"
+    },
+    {
+      "id": "family:nav/surface__token:color-nav-bg-surface-active",
+      "source": "family:nav/surface",
+      "target": "token:color-nav-bg-surface-active"
+    },
+    {
+      "id": "family:nav/surface__token:color-nav-bg-surface-hover",
+      "source": "family:nav/surface",
+      "target": "token:color-nav-bg-surface-hover"
+    },
+    {
+      "id": "family:nav/surface__token:color-nav-bg-surface-selected",
+      "source": "family:nav/surface",
+      "target": "token:color-nav-bg-surface-selected"
+    },
+    {
+      "id": "root__role:radio",
+      "source": "root",
+      "target": "role:radio"
+    },
+    {
+      "id": "role:radio__family:radio/base",
+      "source": "role:radio",
+      "target": "family:radio/base"
+    },
+    {
+      "id": "family:radio/base__token:color-radio-button-icon-disabled",
+      "source": "family:radio/base",
+      "target": "token:color-radio-button-icon-disabled"
+    },
+    {
+      "id": "role:radio__family:radio/surface",
+      "source": "role:radio",
+      "target": "family:radio/surface"
+    },
+    {
+      "id": "family:radio/surface__token:color-radio-button-bg-surface-disabled",
+      "source": "family:radio/surface",
+      "target": "token:color-radio-button-bg-surface-disabled"
+    },
+    {
+      "id": "root__role:scrollbar",
+      "source": "root",
+      "target": "role:scrollbar"
+    },
+    {
+      "id": "role:scrollbar__family:scrollbar/base",
+      "source": "role:scrollbar",
+      "target": "family:scrollbar/base"
+    },
+    {
+      "id": "family:scrollbar/base__token:color-scrollbar-thumb-bg",
+      "source": "family:scrollbar/base",
+      "target": "token:color-scrollbar-thumb-bg"
+    },
+    {
+      "id": "family:scrollbar/base__token:color-scrollbar-thumb-bg-hover",
+      "source": "family:scrollbar/base",
+      "target": "token:color-scrollbar-thumb-bg-hover"
+    },
+    {
+      "id": "root__role:text",
+      "source": "root",
+      "target": "role:text"
+    },
+    {
+      "id": "role:text__family:text/base",
+      "source": "role:text",
+      "target": "family:text/base"
+    },
+    {
+      "id": "family:text/base__token:color-text",
+      "source": "family:text/base",
+      "target": "token:color-text"
+    },
+    {
+      "id": "family:text/base__token:color-text-disabled",
+      "source": "family:text/base",
+      "target": "token:color-text-disabled"
+    },
+    {
+      "id": "role:text__family:text/brand",
+      "source": "role:text",
+      "target": "family:text/brand"
+    },
+    {
+      "id": "family:text/brand__token:color-text-brand",
+      "source": "family:text/brand",
+      "target": "token:color-text-brand"
+    },
+    {
+      "id": "family:text/brand__token:color-text-brand-hover",
+      "source": "family:text/brand",
+      "target": "token:color-text-brand-hover"
+    },
+    {
+      "id": "family:text/brand__token:color-text-brand-on-bg-fill",
+      "source": "family:text/brand",
+      "target": "token:color-text-brand-on-bg-fill"
+    },
+    {
+      "id": "family:text/brand__token:color-text-brand-on-bg-fill-active",
+      "source": "family:text/brand",
+      "target": "token:color-text-brand-on-bg-fill-active"
+    },
+    {
+      "id": "family:text/brand__token:color-text-brand-on-bg-fill-disabled",
+      "source": "family:text/brand",
+      "target": "token:color-text-brand-on-bg-fill-disabled"
+    },
+    {
+      "id": "family:text/brand__token:color-text-brand-on-bg-fill-hover",
+      "source": "family:text/brand",
+      "target": "token:color-text-brand-on-bg-fill-hover"
+    },
+    {
+      "id": "role:text__family:text/success",
+      "source": "role:text",
+      "target": "family:text/success"
+    },
+    {
+      "id": "family:text/success__token:color-text-success",
+      "source": "family:text/success",
+      "target": "token:color-text-success"
+    },
+    {
+      "id": "family:text/success__token:color-text-success-active",
+      "source": "family:text/success",
+      "target": "token:color-text-success-active"
+    },
+    {
+      "id": "family:text/success__token:color-text-success-hover",
+      "source": "family:text/success",
+      "target": "token:color-text-success-hover"
+    },
+    {
+      "id": "family:text/success__token:color-text-success-on-bg-fill",
+      "source": "family:text/success",
+      "target": "token:color-text-success-on-bg-fill"
+    },
+    {
+      "id": "family:text/success__token:color-text-success-secondary",
+      "source": "family:text/success",
+      "target": "token:color-text-success-secondary"
+    },
+    {
+      "id": "role:text__family:text/info",
+      "source": "role:text",
+      "target": "family:text/info"
+    },
+    {
+      "id": "family:text/info__token:color-text-info",
+      "source": "family:text/info",
+      "target": "token:color-text-info"
+    },
+    {
+      "id": "family:text/info__token:color-text-info-active",
+      "source": "family:text/info",
+      "target": "token:color-text-info-active"
+    },
+    {
+      "id": "family:text/info__token:color-text-info-hover",
+      "source": "family:text/info",
+      "target": "token:color-text-info-hover"
+    },
+    {
+      "id": "family:text/info__token:color-text-info-on-bg-fill",
+      "source": "family:text/info",
+      "target": "token:color-text-info-on-bg-fill"
+    },
+    {
+      "id": "family:text/info__token:color-text-info-secondary",
+      "source": "family:text/info",
+      "target": "token:color-text-info-secondary"
+    },
+    {
+      "id": "role:text__family:text/caution",
+      "source": "role:text",
+      "target": "family:text/caution"
+    },
+    {
+      "id": "family:text/caution__token:color-text-caution",
+      "source": "family:text/caution",
+      "target": "token:color-text-caution"
+    },
+    {
+      "id": "family:text/caution__token:color-text-caution-active",
+      "source": "family:text/caution",
+      "target": "token:color-text-caution-active"
+    },
+    {
+      "id": "family:text/caution__token:color-text-caution-hover",
+      "source": "family:text/caution",
+      "target": "token:color-text-caution-hover"
+    },
+    {
+      "id": "family:text/caution__token:color-text-caution-on-bg-fill",
+      "source": "family:text/caution",
+      "target": "token:color-text-caution-on-bg-fill"
+    },
+    {
+      "id": "family:text/caution__token:color-text-caution-secondary",
+      "source": "family:text/caution",
+      "target": "token:color-text-caution-secondary"
+    },
+    {
+      "id": "role:text__family:text/warning",
+      "source": "role:text",
+      "target": "family:text/warning"
+    },
+    {
+      "id": "family:text/warning__token:color-text-warning",
+      "source": "family:text/warning",
+      "target": "token:color-text-warning"
+    },
+    {
+      "id": "family:text/warning__token:color-text-warning-active",
+      "source": "family:text/warning",
+      "target": "token:color-text-warning-active"
+    },
+    {
+      "id": "family:text/warning__token:color-text-warning-hover",
+      "source": "family:text/warning",
+      "target": "token:color-text-warning-hover"
+    },
+    {
+      "id": "family:text/warning__token:color-text-warning-on-bg-fill",
+      "source": "family:text/warning",
+      "target": "token:color-text-warning-on-bg-fill"
+    },
+    {
+      "id": "family:text/warning__token:color-text-warning-secondary",
+      "source": "family:text/warning",
+      "target": "token:color-text-warning-secondary"
+    },
+    {
+      "id": "role:text__family:text/critical",
+      "source": "role:text",
+      "target": "family:text/critical"
+    },
+    {
+      "id": "family:text/critical__token:color-text-critical",
+      "source": "family:text/critical",
+      "target": "token:color-text-critical"
+    },
+    {
+      "id": "family:text/critical__token:color-text-critical-active",
+      "source": "family:text/critical",
+      "target": "token:color-text-critical-active"
+    },
+    {
+      "id": "family:text/critical__token:color-text-critical-hover",
+      "source": "family:text/critical",
+      "target": "token:color-text-critical-hover"
+    },
+    {
+      "id": "family:text/critical__token:color-text-critical-on-bg-fill",
+      "source": "family:text/critical",
+      "target": "token:color-text-critical-on-bg-fill"
+    },
+    {
+      "id": "family:text/critical__token:color-text-critical-secondary",
+      "source": "family:text/critical",
+      "target": "token:color-text-critical-secondary"
+    },
+    {
+      "id": "role:text__family:text/emphasis",
+      "source": "role:text",
+      "target": "family:text/emphasis"
+    },
+    {
+      "id": "family:text/emphasis__token:color-text-emphasis",
+      "source": "family:text/emphasis",
+      "target": "token:color-text-emphasis"
+    },
+    {
+      "id": "family:text/emphasis__token:color-text-emphasis-active",
+      "source": "family:text/emphasis",
+      "target": "token:color-text-emphasis-active"
+    },
+    {
+      "id": "family:text/emphasis__token:color-text-emphasis-hover",
+      "source": "family:text/emphasis",
+      "target": "token:color-text-emphasis-hover"
+    },
+    {
+      "id": "family:text/emphasis__token:color-text-emphasis-on-bg-fill",
+      "source": "family:text/emphasis",
+      "target": "token:color-text-emphasis-on-bg-fill"
+    },
+    {
+      "id": "family:text/emphasis__token:color-text-emphasis-on-bg-fill-active",
+      "source": "family:text/emphasis",
+      "target": "token:color-text-emphasis-on-bg-fill-active"
+    },
+    {
+      "id": "family:text/emphasis__token:color-text-emphasis-on-bg-fill-hover",
+      "source": "family:text/emphasis",
+      "target": "token:color-text-emphasis-on-bg-fill-hover"
+    },
+    {
+      "id": "role:text__family:text/magic",
+      "source": "role:text",
+      "target": "family:text/magic"
+    },
+    {
+      "id": "family:text/magic__token:color-text-magic",
+      "source": "family:text/magic",
+      "target": "token:color-text-magic"
+    },
+    {
+      "id": "family:text/magic__token:color-text-magic-on-bg-fill",
+      "source": "family:text/magic",
+      "target": "token:color-text-magic-on-bg-fill"
+    },
+    {
+      "id": "family:text/magic__token:color-text-magic-secondary",
+      "source": "family:text/magic",
+      "target": "token:color-text-magic-secondary"
+    },
+    {
+      "id": "role:text__family:text/inverse",
+      "source": "role:text",
+      "target": "family:text/inverse"
+    },
+    {
+      "id": "family:text/inverse__token:color-text-inverse",
+      "source": "family:text/inverse",
+      "target": "token:color-text-inverse"
+    },
+    {
+      "id": "family:text/inverse__token:color-text-inverse-secondary",
+      "source": "family:text/inverse",
+      "target": "token:color-text-inverse-secondary"
+    },
+    {
+      "id": "family:text/inverse__token:color-text-link-inverse",
+      "source": "family:text/inverse",
+      "target": "token:color-text-link-inverse"
+    },
+    {
+      "id": "role:text__family:text/link",
+      "source": "role:text",
+      "target": "family:text/link"
+    },
+    {
+      "id": "family:text/link__token:color-text-link",
+      "source": "family:text/link",
+      "target": "token:color-text-link"
+    },
+    {
+      "id": "family:text/link__token:color-text-link-active",
+      "source": "family:text/link",
+      "target": "token:color-text-link-active"
+    },
+    {
+      "id": "family:text/link__token:color-text-link-hover",
+      "source": "family:text/link",
+      "target": "token:color-text-link-hover"
+    },
+    {
+      "id": "role:text__family:text/secondary",
+      "source": "role:text",
+      "target": "family:text/secondary"
+    },
+    {
+      "id": "family:text/secondary__token:color-text-secondary",
+      "source": "family:text/secondary",
+      "target": "token:color-text-secondary"
+    },
+    {
+      "id": "root__role:tooltip",
+      "source": "root",
+      "target": "role:tooltip"
+    },
+    {
+      "id": "role:tooltip__family:tooltip/base",
+      "source": "role:tooltip",
+      "target": "family:tooltip/base"
+    },
+    {
+      "id": "family:tooltip/base__token:color-tooltip-tail-down-border",
+      "source": "family:tooltip/base",
+      "target": "token:color-tooltip-tail-down-border"
+    },
+    {
+      "id": "family:tooltip/base__token:color-tooltip-tail-up-border",
+      "source": "family:tooltip/base",
+      "target": "token:color-tooltip-tail-up-border"
+    },
+    {
+      "id": "root__role:video",
+      "source": "root",
+      "target": "role:video"
+    },
+    {
+      "id": "role:video__family:video/fill",
+      "source": "role:video",
+      "target": "family:video/fill"
+    },
+    {
+      "id": "family:video/fill__token:color-video-thumbnail-play-button-bg-fill",
+      "source": "family:video/fill",
+      "target": "token:color-video-thumbnail-play-button-bg-fill"
+    },
+    {
+      "id": "family:video/fill__token:color-video-thumbnail-play-button-bg-fill-hover",
+      "source": "family:video/fill",
+      "target": "token:color-video-thumbnail-play-button-bg-fill-hover"
+    },
+    {
+      "id": "family:video/fill__token:color-video-thumbnail-play-button-text-on-bg-fill",
+      "source": "family:video/fill",
+      "target": "token:color-video-thumbnail-play-button-text-on-bg-fill"
+    }
+  ]
+}

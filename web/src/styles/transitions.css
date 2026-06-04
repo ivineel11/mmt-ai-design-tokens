@@ -1,0 +1,61 @@
+/* ============================================================
+   View Transition recipes
+   (consumed by React's <ViewTransition> via class props)
+   ============================================================ */
+
+/* Inspector panel: slide + fade in/out from the right edge. */
+::view-transition-new(.insp-in) {
+  animation: insp-slide-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+::view-transition-old(.insp-out) {
+  animation: insp-slide-out 0.32s cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+@keyframes insp-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(28px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes insp-slide-out {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+
+/* Default group morph for shared elements (node swatch <-> inspector hero).
+   React assigns the matched pair a transition group; let the browser morph
+   position + size while we soften the cross-fade. */
+::view-transition-group(*) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::view-transition-image-pair(*) {
+  isolation: isolate;
+}
+
+/* Theme flip: a quick cross-dissolve of whatever is morphing. */
+:root:active-view-transition-type(theme-flip)::view-transition-old(*),
+:root:active-view-transition-type(theme-flip)::view-transition-new(*) {
+  animation-duration: 0.28s;
+}
+
+/* Respect reduced-motion: cut all transition animations. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

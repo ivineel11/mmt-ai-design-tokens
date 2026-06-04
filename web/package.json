@@ -1,0 +1,33 @@
+{
+  "name": "polaris-token-graph-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:graph": "tsx scripts/build-graph.ts",
+    "predev": "npm run build:graph",
+    "dev": "vite",
+    "prebuild": "npm run build:graph",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "@xyflow/react": "^12.3.5",
+    "elkjs": "^0.9.3",
+    "react": "^0.0.0-experimental-557e28fa-20260601",
+    "react-dom": "^0.0.0-experimental-557e28fa-20260601"
+  },
+  "devDependencies": {
+    "@shopify/polaris-tokens": "9.4.2",
+    "@types/node": "^22.19.19",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.60.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

@@ -190,6 +190,7 @@
       "bg-fill-disabled": { "value": "{color.neutral.300}", "type": "color" },
       "bg-fill-secondary": { "value": "{color.neutral.100}", "type": "color" },
       "bg-fill-brand": { "value": "{color.brand.600}", "type": "color" },
+      "bg-fill-info": { "value": "{color.blue.600}", "type": "color" },
       "bg-fill-success": { "value": "{color.green.700}", "type": "color" },
       "bg-fill-caution": { "value": "{color.yellow.700}", "type": "color" },
       "bg-fill-warning": { "value": "{color.red.700}", "type": "color" },

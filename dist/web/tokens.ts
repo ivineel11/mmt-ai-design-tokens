@@ -189,6 +189,7 @@ export default {
     "bg-fill-disabled": "#D6D6D6",
     "bg-fill-secondary": "#F5F5F5",
     "bg-fill-brand": "#294DFF",
+    "bg-fill-info": "#155DFC",
     "bg-fill-success": "#008236",
     "bg-fill-caution": "#A65F00",
     "bg-fill-warning": "#C10007",

@@ -117,6 +117,7 @@ object Tokens {
   val colorBgFillBrand = #294DFF
   val colorBgFillCaution = #A65F00
   val colorBgFillDisabled = #D6D6D6
+  val colorBgFillInfo = #155DFC
   val colorBgFillSecondary = #F5F5F5
   val colorBgFillSuccess = #008236
   val colorBgFillWarning = #C10007

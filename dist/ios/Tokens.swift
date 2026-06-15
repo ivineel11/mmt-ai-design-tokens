@@ -116,6 +116,7 @@ public enum Tokens {
     public static let colorBgFillBrand = #294DFF
     public static let colorBgFillCaution = #A65F00
     public static let colorBgFillDisabled = #D6D6D6
+    public static let colorBgFillInfo = #155DFC
     public static let colorBgFillSecondary = #F5F5F5
     public static let colorBgFillSuccess = #008236
     public static let colorBgFillWarning = #C10007

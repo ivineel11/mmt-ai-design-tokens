@@ -289,8 +289,8 @@ public enum Tokens {
     public static let colorTextTertiary = #A5A5A5
     public static let colorTextUserchat = #372AAC
     public static let colorTextWarning = #C10007
-    public static let colorTextWarningOnBgFill = #FFFFFF
-    public static let colorTextWarningOnBgSubtle = #C10007
+    public static let colorTextWarningOnBgFillStrong = #FFFFFF
+    public static let colorTextWarningOnBgFillSubtle = #C10007
     public static let colorViolet100 = #EDE9FE
     public static let colorViolet200 = #DDD6FF
     public static let colorViolet300 = #C4B4FF

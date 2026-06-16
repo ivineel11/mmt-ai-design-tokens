@@ -290,8 +290,8 @@ object Tokens {
   val colorTextTertiary = #A5A5A5
   val colorTextUserchat = #372AAC
   val colorTextWarning = #C10007
-  val colorTextWarningOnBgFill = #FFFFFF
-  val colorTextWarningOnBgSubtle = #C10007
+  val colorTextWarningOnBgFillStrong = #FFFFFF
+  val colorTextWarningOnBgFillSubtle = #C10007
   val colorViolet100 = #EDE9FE
   val colorViolet200 = #DDD6FF
   val colorViolet300 = #C4B4FF

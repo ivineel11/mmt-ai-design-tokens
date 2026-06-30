@@ -43,6 +43,135 @@ const FONT_WEIGHTS = {
 const typeOf = (t) => t.$type ?? t.type;
 const valueOf = (t) => t.$value ?? t.value;
 
+const HEX_COLOR = /^#([0-9A-Fa-f]{3,8})$/;
+const CSS_LINEAR_GRADIENT =
+  /^linear-gradient\((\d+(?:\.\d+)?)deg,\s*(.+)\)$/;
+
+/** Expand #RGB / #RRGGBB / #RRGGBBAA into 0–255 channels. */
+function parseHex(hex) {
+  let h = hex.slice(1);
+  if (h.length === 3) {
+    h = h
+      .split("")
+      .map((c) => c + c)
+      .join("");
+  }
+  if (h.length === 6) {
+    return {
+      r: parseInt(h.slice(0, 2), 16),
+      g: parseInt(h.slice(2, 4), 16),
+      b: parseInt(h.slice(4, 6), 16),
+      a: 255,
+    };
+  }
+  if (h.length === 8) {
+    return {
+      r: parseInt(h.slice(0, 2), 16),
+      g: parseInt(h.slice(2, 4), 16),
+      b: parseInt(h.slice(4, 6), 16),
+      a: parseInt(h.slice(6, 8), 16),
+    };
+  }
+  throw new Error(`Invalid hex color: ${hex}`);
+}
+
+function channelUnit(n) {
+  return Number((n / 255).toFixed(6));
+}
+
+/** CSS linear-gradient angle -> normalized start/end points (y increases downward). */
+function cssAngleToPoints(angleDeg) {
+  const rad = ((angleDeg - 90) * Math.PI) / 180;
+  const x = Math.cos(rad);
+  const y = Math.sin(rad);
+  return {
+    startX: 0.5 - x * 0.5,
+    startY: 0.5 - y * 0.5,
+    endX: 0.5 + x * 0.5,
+    endY: 0.5 + y * 0.5,
+  };
+}
+
+function parseGradientStops(stopsStr) {
+  const stops = [];
+  const re = /#([0-9A-Fa-f]{3,8})\s+([\d.]+)%/g;
+  let match;
+  while ((match = re.exec(stopsStr)) !== null) {
+    stops.push({
+      hex: `#${match[1]}`,
+      position: parseFloat(match[2]) / 100,
+    });
+  }
+  if (stops.length < 2) {
+    throw new Error(`Invalid gradient stops: ${stopsStr}`);
+  }
+  return stops;
+}
+
+function isColorToken(token) {
+  const value = `${valueOf(token)}`;
+  if (typeOf(token) !== "color" || typeof valueOf(token) !== "string") return false;
+  if (
+    value.startsWith("Color(") ||
+    value.startsWith("Brush.") ||
+    value.startsWith("LinearGradient(")
+  ) {
+    return false;
+  }
+  return true;
+}
+
+function isGradientColorToken(token) {
+  return isColorToken(token) && `${valueOf(token)}`.includes("linear-gradient(");
+}
+
+function toIosColor(hex) {
+  const { r, g, b, a } = parseHex(hex);
+  if (a < 255) {
+    return `Color(.sRGB, red: ${channelUnit(r)}, green: ${channelUnit(g)}, blue: ${channelUnit(b)}, opacity: ${channelUnit(a)})`;
+  }
+  return `Color(red: ${channelUnit(r)}, green: ${channelUnit(g)}, blue: ${channelUnit(b)})`;
+}
+
+function toAndroidColor(hex) {
+  const { r, g, b, a } = parseHex(hex);
+  const argb = ((a << 24) | (r << 16) | (g << 8) | b) >>> 0;
+  return `Color(0x${argb.toString(16).toUpperCase().padStart(8, "0")})`;
+}
+
+function toIosColorValue(value) {
+  if (HEX_COLOR.test(value)) return toIosColor(value);
+
+  const gradient = value.match(CSS_LINEAR_GRADIENT);
+  if (gradient) {
+    const { startX, startY, endX, endY } = cssAngleToPoints(parseFloat(gradient[1]));
+    const stops = parseGradientStops(gradient[2])
+      .map(
+        (stop) =>
+          `Gradient.Stop(color: ${toIosColor(stop.hex)}, location: ${stop.position})`,
+      )
+      .join(", ");
+    return `LinearGradient(gradient: Gradient(stops: [${stops}]), startPoint: UnitPoint(x: ${startX}, y: ${startY}), endPoint: UnitPoint(x: ${endX}, y: ${endY}))`;
+  }
+
+  throw new Error(`Unsupported iOS color value: ${value}`);
+}
+
+function toAndroidColorValue(value) {
+  if (HEX_COLOR.test(value)) return toAndroidColor(value);
+
+  const gradient = value.match(CSS_LINEAR_GRADIENT);
+  if (gradient) {
+    const { startX, startY, endX, endY } = cssAngleToPoints(parseFloat(gradient[1]));
+    const stops = parseGradientStops(gradient[2])
+      .map((stop) => `${stop.position}f to ${toAndroidColor(stop.hex)}`)
+      .join(", ");
+    return `Brush.linearGradient(${stops}, start = Offset(${startX}f, ${startY}f), end = Offset(${endX}f, ${endY}f))`;
+  }
+
+  throw new Error(`Unsupported Android color value: ${value}`);
+}
+
 /** `-12` style object keys collide with `12` once camel/kebab-cased; rename them. */
 function renameNegativeKeys(node) {
   if (node === null || typeof node !== "object" || Array.isArray(node)) {
@@ -56,9 +185,78 @@ function renameNegativeKeys(node) {
   return out;
 }
 
+function tokenValue(token) {
+  if (token === null || typeof token !== "object") return token;
+  return token.$value ?? token.value;
+}
+
+function isTokenLeaf(node) {
+  return (
+    node !== null &&
+    typeof node === "object" &&
+    !Array.isArray(node) &&
+    ("value" in node || "$value" in node)
+  );
+}
+
+/** Walk nested sets and resolve `{color.family.step}` refs inside gradient strings. */
+function resolveColorReference(ref, dictionary, stack = new Set()) {
+  if (stack.has(ref)) {
+    throw new Error(`Circular color reference: ${ref}`);
+  }
+  stack.add(ref);
+
+  let node = dictionary;
+  for (const segment of ref.split(".")) {
+    node = node?.[segment];
+  }
+  if (!isTokenLeaf(node)) {
+    throw new Error(`Unresolved color reference: {${ref}}`);
+  }
+
+  let resolved = `${tokenValue(node)}`;
+  if (/^\{[^}]+\}$/.test(resolved)) {
+    resolved = resolveColorReference(resolved.slice(1, -1), dictionary, stack);
+  }
+  return resolved;
+}
+
+function resolveGradientString(value, dictionary) {
+  return value.replace(/\{([^}]+)\}/g, (_, ref) => resolveColorReference(ref, dictionary));
+}
+
+function resolveGradientColors(node, dictionary = node) {
+  if (isTokenLeaf(node)) {
+    const value = tokenValue(node);
+    if (
+      typeof value === "string" &&
+      value.includes("linear-gradient(") &&
+      value.includes("{")
+    ) {
+      const key = node.$value !== undefined ? "$value" : "value";
+      node[key] = resolveGradientString(value, dictionary);
+    }
+    return node;
+  }
+
+  if (node === null || typeof node !== "object" || Array.isArray(node)) {
+    return node;
+  }
+
+  for (const [key, child] of Object.entries(node)) {
+    node[key] = resolveGradientColors(child, dictionary);
+  }
+  return node;
+}
+
 StyleDictionary.registerPreprocessor({
   name: "mmt/rename-negative",
   preprocessor: (dictionary) => renameNegativeKeys(dictionary),
+});
+
+StyleDictionary.registerPreprocessor({
+  name: "mmt/resolve-gradient-colors",
+  preprocessor: (dictionary) => resolveGradientColors(structuredClone(dictionary)),
 });
 
 // Named font weights (incl. the malformed "Italic" / "Semibold Italic") -> numbers.
@@ -114,9 +312,43 @@ StyleDictionary.registerTransform({
   },
 });
 
+// iOS: hex colors -> SwiftUI Color; CSS linear-gradients -> LinearGradient.
+StyleDictionary.registerTransform({
+  name: "mmt/color/ios",
+  type: "value",
+  transitive: false,
+  filter: (token) => isColorToken(token) && !isGradientColorToken(token),
+  transform: (token) => toIosColorValue(`${valueOf(token)}`),
+});
+
+StyleDictionary.registerTransform({
+  name: "mmt/color/ios-gradient",
+  type: "value",
+  transitive: false,
+  filter: isGradientColorToken,
+  transform: (token) => toIosColorValue(`${valueOf(token)}`),
+});
+
+// Android: hex colors -> Compose Color; CSS linear-gradients -> Brush.linearGradient.
+StyleDictionary.registerTransform({
+  name: "mmt/color/android",
+  type: "value",
+  transitive: false,
+  filter: (token) => isColorToken(token) && !isGradientColorToken(token),
+  transform: (token) => toAndroidColorValue(`${valueOf(token)}`),
+});
+
+StyleDictionary.registerTransform({
+  name: "mmt/color/android-gradient",
+  type: "value",
+  transitive: false,
+  filter: isGradientColorToken,
+  transform: (token) => toAndroidColorValue(`${valueOf(token)}`),
+});
+
 const sd = new StyleDictionary({
   source: ["tokens/tokens.json"],
-  preprocessors: ["tokens-studio", "mmt/rename-negative"],
+  preprocessors: ["tokens-studio", "mmt/rename-negative", "mmt/resolve-gradient-colors"],
   expand: { typesMap: true },
   platforms: {
     "web-css": {
@@ -138,6 +370,8 @@ const sd = new StyleDictionary({
         "mmt/fontWeight/number",
         "mmt/dimension/unitless",
         "mmt/string/quote",
+        "mmt/color/ios-gradient",
+        "mmt/color/ios",
       ],
       buildPath: "dist/ios/",
       files: [
@@ -155,6 +389,8 @@ const sd = new StyleDictionary({
         "mmt/fontWeight/number",
         "mmt/dimension/compose",
         "mmt/string/quote",
+        "mmt/color/android-gradient",
+        "mmt/color/android",
       ],
       buildPath: "dist/android/",
       files: [
@@ -164,6 +400,12 @@ const sd = new StyleDictionary({
           options: {
             className: "Tokens",
             packageName: "ai.mmt.tokens",
+            import: [
+              "androidx.compose.ui.geometry.Offset",
+              "androidx.compose.ui.graphics.Brush",
+              "androidx.compose.ui.graphics.Color",
+              "androidx.compose.ui.unit.*",
+            ],
           },
         },
       ],

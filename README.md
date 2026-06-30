@@ -67,8 +67,11 @@ npm run build:tokens
 
 1. **Preprocesses** the dictionary (`tokens-studio` hoists token sets; `mmt/rename-negative` renames `-12` spacing keys to `minus12`)
 2. **Expands** composite typography tokens into individual `fontFamily`, `fontWeight`, `fontSize`, `lineHeight`, and `letterSpacing` properties
-3. **Resolves** all `{references}` to final values
-4. **Transforms** values per platform (font weight names → numbers, `px` → unitless/sp/dp, quoted font strings)
+3. **Resolves** all `{references}` to final values (including `{color.*}` refs embedded inside gradient strings via `mmt/resolve-gradient-colors`)
+4. **Transforms** values per platform:
+   - Font weight names → numbers; italic styles split into weight + `fontStyle`
+   - Dimensions: `px` → unitless (iOS), `sp`/`dp` (Android)
+   - **Colors (iOS/Android only):** hex → native `Color(...)` / `Brush.linearGradient(...)` — web keeps hex strings and CSS gradients
 5. **Emits** CSS, ESM, Swift, and Kotlin files into `dist/`
 
 Both `primitives` and `semantic` tokens land in a **flat output namespace** — there is no `primitives.` prefix in generated code.
@@ -79,8 +82,8 @@ Both `primitives` and `semantic` tokens land in a **flat output namespace** — 
 |----------|--------|--------|---------|
 | Web (CSS) | `@import "./dist/web/tokens.css"` | kebab-case CSS vars | `var(--color-text-primary)` |
 | Web (TS) | `import tokens from "./dist/web/tokens.ts"` | camelCase object keys | `tokens.colorTextPrimary` |
-| iOS | Copy / link `Tokens.swift` | camelCase static lets | `Tokens.colorTextPrimary` |
-| Android | Copy / link `Tokens.kt` | camelCase vals in `ai.mmt.tokens` | `Tokens.colorTextPrimary` |
+| iOS | Copy / link `Tokens.swift` | camelCase static lets | `Tokens.colorTextPrimary` (`Color`) |
+| Android | Copy / link `Tokens.kt` | camelCase vals in `ai.mmt.tokens` | `Tokens.colorTextPrimary` (`Color`) |
 
 **Rule of thumb:** product code should consume **semantic** tokens (`text-primary`, `radius-md`, `body.sm.medium`) rather than primitives (`neutral-950`, `borderRadius-8`).
 
@@ -117,20 +120,45 @@ The token set order is fixed in `$metadata.tokenSetOrder`: **primitives first, s
 |-------|------|--------------|
 | Preprocessor | `tokens-studio` | Hoists `primitives` and `semantic` sets to the dictionary root so cross-set references like `{fontSize.16}` resolve |
 | Preprocessor | `mmt/rename-negative` | Renames keys like `spacing.-12` → `spacing.minus12` to avoid collisions after camelCase/kebab-case conversion |
+| Preprocessor | `mmt/resolve-gradient-colors` | Inlines `{color.family.step}` references inside `linear-gradient(...)` strings before platform transforms run |
 | Expand | `typesMap: true` | Splits composite `typography` tokens into individual output properties |
 | Transform | `mmt/fontWeight/number` | Converts string weights (`"Italic"`, `"Semibold Italic"`) to numeric weights; italic styles become weight + `fontStyle: italic` |
 | Transform | `mmt/dimension/unitless` (iOS) | Strips `px` suffix for CGFloat-compatible numbers |
 | Transform | `mmt/dimension/compose` (Android) | Converts `px` → `sp` for text metrics, `dp` for layout |
 | Transform | `mmt/string/quote` (iOS/Android) | Wraps font family strings as native string literals |
+| Transform | `mmt/color/ios` (iOS) | Hex colors → `Color(red:green:blue:)` (or sRGB + opacity for `#RRGGBBAA`) |
+| Transform | `mmt/color/ios-gradient` (iOS) | CSS `linear-gradient(...)` → SwiftUI `LinearGradient(gradient:startPoint:endPoint:)` |
+| Transform | `mmt/color/android` (Android) | Hex colors → Compose `Color(0xAARRGGBB)` |
+| Transform | `mmt/color/android-gradient` (Android) | CSS `linear-gradient(...)` → Compose `Brush.linearGradient(...)` |
 
 **Platform outputs:**
 
 | Platform key | Transforms | Format | Output |
 |--------------|------------|--------|--------|
-| `web-css` | kebab-case names | `css/variables` | `dist/web/tokens.css` |
-| `web-js` | camelCase names | `javascript/esm` | `dist/web/tokens.ts` |
-| `ios` | unitless dimensions, quoted strings | `ios-swift/enum.swift` | `dist/ios/Tokens.swift` |
-| `android` | compose units, quoted strings | `compose/object` | `dist/android/Tokens.kt` |
+| `web-css` | kebab-case names; hex / CSS gradients unchanged | `css/variables` | `dist/web/tokens.css` |
+| `web-js` | camelCase names; hex / CSS gradients unchanged | `javascript/esm` | `dist/web/tokens.ts` |
+| `ios` | unitless dimensions, quoted strings, native `Color` / `LinearGradient` | `ios-swift/enum.swift` | `dist/ios/Tokens.swift` |
+| `android` | compose units, quoted strings, native `Color` / `Brush` | `compose/object` | `dist/android/Tokens.kt` |
+
+#### Native color transforms (iOS & Android)
+
+Web outputs keep token colors as hex strings (or CSS `linear-gradient(...)` for AI tokens). iOS and Android get **compile-ready native types** so engineers do not wrap hex values manually.
+
+| Input (resolved token value) | iOS output | Android output |
+|------------------------------|------------|----------------|
+| `#294DFF` | `Color(red: 0.160784, green: 0.301961, blue: 1)` | `Color(0xFF294DFF)` |
+| `#RRGGBBAA` (8-digit hex) | `Color(.sRGB, red: …, green: …, blue: …, opacity: …)` | `Color(0xAARRGGBB)` |
+| `linear-gradient(90deg, #FFD230 0%, …)` | `LinearGradient(gradient: Gradient(stops: […]), startPoint: …, endPoint: …)` | `Brush.linearGradient(0f to Color(…), …, start = Offset(…), end = Offset(…))` |
+
+How gradient conversion works:
+
+1. **`mmt/resolve-gradient-colors`** walks the dictionary and replaces `{color.violet.50}`-style references inside gradient strings with resolved hex values.
+2. The CSS angle (e.g. `105deg`, `225deg`) is converted to normalized start/end points (CSS 0° = upward; converted for SwiftUI/Compose coordinate systems).
+3. Each color stop (`#hex NN%`) becomes a native gradient stop with a 0–1 location.
+
+Gradient transforms run **before** solid-color transforms on each platform (`mmt/color/ios-gradient` → `mmt/color/ios`, same on Android) so already-converted values are not double-processed.
+
+**Affected tokens:** all 214 color tokens — primitive palette steps plus semantic roles. Solid semantic colors (e.g. `color.text-primary`) and gradient semantic colors (e.g. `color.bg-fill-ai`, `color.text-ai`, `color.border-ai-variant*`) all emit native types on mobile.
 
 ---
 
@@ -202,7 +230,15 @@ A full spacing scale exists in primitives (`spacing.0` through `spacing.64`, plu
 
 ### 8. Gradient tokens
 
-AI-related semantic colors use CSS `linear-gradient(...)` strings with embedded primitive references. These compile to CSS as-is. iOS and Android consumers may need platform-specific handling for gradient rendering.
+AI-related semantic colors use CSS `linear-gradient(...)` strings with embedded primitive references (e.g. `{color.violet.50}`). The build handles them differently per platform:
+
+| Platform | Output |
+|----------|--------|
+| **Web** | CSS gradient string passed through unchanged |
+| **iOS** | SwiftUI `LinearGradient` with `Gradient.Stop` entries and computed `UnitPoint` start/end |
+| **Android** | Compose `Brush.linearGradient` with `Color` stops and `Offset` start/end |
+
+The `mmt/resolve-gradient-colors` preprocessor resolves token references inside gradient strings before the native color transforms run. When adding a new gradient token, author it as a CSS gradient in `tokens/tokens.json` — do not hand-write Swift or Kotlin gradient code in product apps.
 
 ### 9. Build pipeline customizations
 
@@ -210,11 +246,14 @@ AI-related semantic colors use CSS `linear-gradient(...)` strings with embedded 
 |-----------|---------|
 | `tokens-studio` preprocessor | Hoists `primitives` / `semantic` sets to root so cross-set `{references}` resolve |
 | `mmt/rename-negative` | Renames `-12` spacing keys to `minus12` to avoid name collisions |
+| `mmt/resolve-gradient-colors` | Resolves `{color.*}` references embedded in gradient strings |
 | `expand` (typography) | Splits composite typography tokens into individual properties |
 | `mmt/fontWeight/number` | Converts string weights like `"Italic"` → numeric 400 + italic style |
 | `mmt/dimension/unitless` (iOS) | Strips `px` for CGFloat-compatible values |
 | `mmt/dimension/compose` (Android) | Converts `px` → `sp` (text) or `dp` (layout) |
 | `mmt/string/quote` (iOS/Android) | Wraps font family strings as native literals |
+| `mmt/color/ios` / `mmt/color/ios-gradient` | Hex → SwiftUI `Color`; CSS gradients → `LinearGradient` |
+| `mmt/color/android` / `mmt/color/android-gradient` | Hex → Compose `Color`; CSS gradients → `Brush.linearGradient` |
 
 ### 10. Flat output namespace
 
@@ -274,7 +313,7 @@ Both primitives and semantics merge into a single flat namespace in generated ou
 - Don't create one-off semantic tokens for a single screen — extend the shared taxonomy instead.
 - Don't add font sizes without corresponding line heights in the typography scale.
 - Don't use negative spacing keys in references — the build renames them (`spacing.-8` → `spacing.minus8` in output).
-- Don't assume gradient tokens work identically on iOS/Android without platform testing.
+- Don't hand-convert hex colors or CSS gradients in iOS/Android app code — use the generated `Tokens` values directly.
 - Don't remove or rename tokens without checking downstream consumers and Figma sync.
 
 ---
@@ -859,19 +898,41 @@ console.log(tokens.colorBgFillBrand); // "#294DFF"
 
 ### iOS (SwiftUI)
 
+Color tokens are emitted as SwiftUI `Color` or `LinearGradient` values — use them directly (no `Color(...)` wrapper):
+
 ```swift
 Text("Hello")
   .font(.system(size: Tokens.bodySmMediumFontSize))
-  .foregroundColor(Color(Tokens.colorTextPrimary))
+  .foregroundColor(Tokens.colorTextPrimary)
+
+// Solid fill
+RoundedRectangle(cornerRadius: Tokens.radiusMd)
+  .fill(Tokens.colorBgFillBrand)
+
+// Gradient fill (e.g. AI tokens)
+RoundedRectangle(cornerRadius: Tokens.radiusMd)
+  .fill(Tokens.colorBgFillAi)
 ```
 
 ### Android (Compose)
+
+Solid color tokens are `Color`; gradient tokens are `Brush`. Use the matching Compose modifier:
 
 ```kotlin
 Text(
   text = "Hello",
   fontSize = Tokens.bodySmMediumFontSize,
-  color = Color(Tokens.colorTextPrimary)
+  color = Tokens.colorTextPrimary,
+)
+
+// Solid background
+Box(
+  modifier = Modifier.background(Tokens.colorBgFillBrand),
+)
+
+// Gradient background (Brush tokens — colorBgFillAi, colorTextAi, border-ai variants, etc.)
+Box(
+  modifier = Modifier.background(Tokens.colorBgFillAi),
 )
 ```
 

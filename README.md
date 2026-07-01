@@ -249,11 +249,12 @@ The `mmt/resolve-gradient-colors` preprocessor resolves token references inside 
 | `mmt/resolve-gradient-colors` | Resolves `{color.*}` references embedded in gradient strings |
 | `expand` (typography) | Splits composite typography tokens into individual properties |
 | `mmt/fontWeight/number` | Converts string weights like `"Italic"` → numeric 400 + italic style |
-| `mmt/dimension/unitless` (iOS) | Strips `px` for CGFloat-compatible values |
+| `mmt/dimension/unitless` (iOS) | Strips `px` and wraps as `CGFloat(...)` so values drop into SwiftUI APIs |
 | `mmt/dimension/compose` (Android) | Converts `px` → `sp` (text) or `dp` (layout) |
 | `mmt/string/quote` (iOS/Android) | Wraps font family strings as native literals |
 | `mmt/color/ios` / `mmt/color/ios-gradient` | Hex → SwiftUI `Color`; CSS gradients → `LinearGradient` |
 | `mmt/color/android` / `mmt/color/android-gradient` | Hex → Compose `Color`; CSS gradients → `Brush.linearGradient` |
+| `mmt/ios-line-height-modifier` (iOS format) | Emits `LineHeight.swift` — a `.lineHeight` SwiftUI modifier that converts total line-box height → line spacing |
 
 ### 10. Flat output namespace
 
@@ -898,7 +899,7 @@ console.log(tokens.colorBgFillBrand); // "#294DFF"
 
 ### iOS (SwiftUI)
 
-Color tokens are emitted as SwiftUI `Color` or `LinearGradient` values — use them directly (no `Color(...)` wrapper):
+Color tokens are emitted as SwiftUI `Color` or `LinearGradient` values — use them directly (no `Color(...)` wrapper). Numeric dimension tokens (font size, line height, letter spacing, radius, spacing) are emitted as `CGFloat`, so they drop straight into SwiftUI APIs without manual casting:
 
 ```swift
 Text("Hello")
@@ -913,6 +914,29 @@ RoundedRectangle(cornerRadius: Tokens.radiusMd)
 RoundedRectangle(cornerRadius: Tokens.radiusMd)
   .fill(Tokens.colorBgFillAi)
 ```
+
+#### Line height
+
+⚠️ **Do not pass a `*LineHeight` token to `.lineSpacing(_:)`.** Line-height tokens store the **total line-box height** (the same model Figma, CSS `line-height`, and Compose `lineHeight` use). SwiftUI's `.lineSpacing(_:)` is different — it only adds space *between* lines, so passing the token directly over-spaces text and makes iOS diverge from web/Android.
+
+Use the generated `.lineHeight` modifier (`dist/ios/LineHeight.swift`) instead. It converts the total line height into the correct SwiftUI line spacing (`lineHeight − font.lineHeight`) and pads the top/bottom by half the leading so single lines and the first/last line match the web/Android box:
+
+```swift
+// Preferred: pass the exact UIFont you render with (most accurate metrics)
+Text("Multi-line copy that wraps")
+  .font(.system(size: Tokens.bodyMdRomanFontSize))
+  .lineHeight(Tokens.bodyMdRomanLineHeight,
+              for: .systemFont(ofSize: Tokens.bodyMdRomanFontSize))
+
+// Convenience: resolve a UIFont from token font family + size
+// (falls back to the system font if the custom font isn't registered)
+Text("Multi-line copy that wraps")
+  .lineHeight(Tokens.bodyMdRomanLineHeight,
+              fontName: Tokens.bodyMdRomanFontFamily,
+              fontSize: Tokens.bodyMdRomanFontSize)
+```
+
+Why this exists: SwiftUI's `Font` doesn't expose line metrics, and `.lineSpacing` models *leading between lines* rather than a total line box. Web (`line-height`) and Android (Compose `lineHeight`) both interpret the token as a total box, so only iOS needs this conversion step to render identically.
 
 ### Android (Compose)
 
@@ -948,4 +972,5 @@ Box(
 | `dist/web/tokens.css` | Generated CSS custom properties |
 | `dist/web/tokens.ts` | Generated ESM token object |
 | `dist/ios/Tokens.swift` | Generated SwiftUI enum |
+| `dist/ios/LineHeight.swift` | Generated SwiftUI `.lineHeight` modifier (total line-box height → line spacing) |
 | `dist/android/Tokens.kt` | Generated Compose object (`ai.mmt.tokens`) |

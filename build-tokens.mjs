@@ -274,13 +274,18 @@ StyleDictionary.registerTransform({
   },
 });
 
-// iOS: strip the px unit so dimensions/sizes become bare CGFloat-compatible numbers.
+// iOS: strip the px unit and emit an explicit `CGFloat(...)`. SwiftUI dimension APIs
+// (`.system(size:)`, `.lineSpacing(_:)`, `.cornerRadius(_:)`, `.padding(_:)`) all take
+// CGFloat, and Swift does NOT implicitly convert Int/Double literals to CGFloat, so a
+// bare number would fail to compile at the call site. lineHeight tokens stay as the
+// total line-box height here (matching Figma/CSS/Android); the runtime `.lineHeight`
+// modifier (see mmt/ios-line-height-modifier) converts that to SwiftUI line spacing.
 StyleDictionary.registerTransform({
   name: "mmt/dimension/unitless",
   type: "value",
   transitive: true,
   filter: (token) => typeof valueOf(token) === "string" && PX.test(valueOf(token)),
-  transform: (token) => parseFloat(valueOf(token)),
+  transform: (token) => `CGFloat(${parseFloat(valueOf(token))})`,
 });
 
 // Android: px -> Compose units. Text metrics use sp, everything else uses dp.
@@ -346,6 +351,60 @@ StyleDictionary.registerTransform({
   transform: (token) => toAndroidColorValue(`${valueOf(token)}`),
 });
 
+// iOS runtime helper: SwiftUI's `.lineSpacing` is additive leading (gap *between* lines),
+// NOT the total line-box height that Figma/CSS/Compose use. This modifier converts a
+// design-token line height into the correct SwiftUI representation so iOS text matches
+// web and Android: spacing = lineHeight - font.lineHeight, plus half-leading padding on
+// the top/bottom so single lines and the first/last line get the same box as the web.
+StyleDictionary.registerFormat({
+  name: "mmt/ios-line-height-modifier",
+  format: ({ file }) => `//
+// ${file.destination}
+//
+
+// Do not edit directly, this file was auto-generated.
+
+import SwiftUI
+import UIKit
+
+public extension View {
+    /// Applies a design-token line height to text.
+    ///
+    /// Design tokens (\`Tokens.*LineHeight\`) express the **total line-box height**
+    /// (the Figma/CSS/Android model). SwiftUI's \`.lineSpacing(_:)\` instead adds space
+    /// only *between* lines, so applying a token value directly would over-space text.
+    /// This modifier converts it: it subtracts the font's intrinsic line height to get
+    /// the inter-line spacing, then pads the top and bottom by half the leading so a
+    /// single line (and the first/last line of a paragraph) occupies the same vertical
+    /// box it does on web and Android.
+    ///
+    /// - Parameters:
+    ///   - lineHeight: Total line-box height, e.g. \`Tokens.bodyMdRomanLineHeight\`.
+    ///   - uiFont: The \`UIFont\` actually used to render the text. Its \`lineHeight\`
+    ///     provides the intrinsic metrics SwiftUI does not expose.
+    func lineHeight(_ lineHeight: CGFloat, for uiFont: UIFont) -> some View {
+        let leading = max(0, lineHeight - uiFont.lineHeight)
+        return self
+            .lineSpacing(leading)
+            .padding(.vertical, leading / 2)
+    }
+
+    /// Convenience overload that resolves a \`UIFont\` from a token font family and size,
+    /// falling back to the system font of that size if the custom font is unavailable.
+    ///
+    /// - Parameters:
+    ///   - lineHeight: Total line-box height, e.g. \`Tokens.bodyMdRomanLineHeight\`.
+    ///   - fontName: Token font family, e.g. \`Tokens.bodyMdRomanFontFamily\`.
+    ///   - fontSize: Token font size, e.g. \`Tokens.bodyMdRomanFontSize\`.
+    func lineHeight(_ lineHeight: CGFloat, fontName: String, fontSize: CGFloat) -> some View {
+        let uiFont = UIFont(name: fontName, size: fontSize)
+            ?? .systemFont(ofSize: fontSize)
+        return self.lineHeight(lineHeight, for: uiFont)
+    }
+}
+`,
+});
+
 const sd = new StyleDictionary({
   source: ["tokens/tokens.json"],
   preprocessors: ["tokens-studio", "mmt/rename-negative", "mmt/resolve-gradient-colors"],
@@ -379,6 +438,10 @@ const sd = new StyleDictionary({
           destination: "Tokens.swift",
           format: "ios-swift/enum.swift",
           options: { className: "Tokens", import: ["SwiftUI"] },
+        },
+        {
+          destination: "LineHeight.swift",
+          format: "mmt/ios-line-height-modifier",
         },
       ],
     },

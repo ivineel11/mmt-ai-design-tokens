@@ -1,0 +1,81 @@
+/**
+ * Adobe Fonts (Typekit) — web overrides for https://use.typekit.net/sag3tan.css
+ *
+ * Family: design-token "Avenir" → Adobe CSS name "avenir-lt-pro"
+ * Black:  token weight 900 → Adobe "95 Black" is served as font-weight 800 (fvd n8)
+ */
+:root {
+  --font-family-avenir: "avenir-lt-pro", sans-serif;
+  --font-stack-avenir: "avenir-lt-pro", sans-serif;
+  --font-weight-black: 800;
+  --title-lg-avenir-roman-font-family: "avenir-lt-pro", sans-serif;
+  --title-lg-avenir-medium-font-family: "avenir-lt-pro", sans-serif;
+  --title-lg-avenir-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --title-lg-avenir-black-font-family: "avenir-lt-pro", sans-serif;
+  --title-md-avenir-roman-font-family: "avenir-lt-pro", sans-serif;
+  --title-md-avenir-medium-font-family: "avenir-lt-pro", sans-serif;
+  --title-md-avenir-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --title-md-avenir-black-font-family: "avenir-lt-pro", sans-serif;
+  --title-sm-avenir-roman-font-family: "avenir-lt-pro", sans-serif;
+  --title-sm-avenir-medium-font-family: "avenir-lt-pro", sans-serif;
+  --title-sm-avenir-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --title-sm-avenir-black-font-family: "avenir-lt-pro", sans-serif;
+  --title-xs-avenir-roman-font-family: "avenir-lt-pro", sans-serif;
+  --title-xs-avenir-medium-font-family: "avenir-lt-pro", sans-serif;
+  --title-xs-avenir-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --title-xs-avenir-black-font-family: "avenir-lt-pro", sans-serif;
+  --title-2xs-avenir-roman-font-family: "avenir-lt-pro", sans-serif;
+  --title-2xs-avenir-medium-font-family: "avenir-lt-pro", sans-serif;
+  --title-2xs-avenir-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --title-2xs-avenir-black-font-family: "avenir-lt-pro", sans-serif;
+  --body-lg-roman-font-family: "avenir-lt-pro", sans-serif;
+  --body-lg-medium-font-family: "avenir-lt-pro", sans-serif;
+  --body-lg-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --body-lg-black-font-family: "avenir-lt-pro", sans-serif;
+  --body-md-roman-font-family: "avenir-lt-pro", sans-serif;
+  --body-md-medium-font-family: "avenir-lt-pro", sans-serif;
+  --body-md-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --body-md-black-font-family: "avenir-lt-pro", sans-serif;
+  --body-sm-roman-font-family: "avenir-lt-pro", sans-serif;
+  --body-sm-medium-font-family: "avenir-lt-pro", sans-serif;
+  --body-sm-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --body-sm-black-font-family: "avenir-lt-pro", sans-serif;
+  --body-xs-roman-font-family: "avenir-lt-pro", sans-serif;
+  --body-xs-medium-font-family: "avenir-lt-pro", sans-serif;
+  --body-xs-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --body-xs-black-font-family: "avenir-lt-pro", sans-serif;
+  --body-2xs-roman-font-family: "avenir-lt-pro", sans-serif;
+  --body-2xs-medium-font-family: "avenir-lt-pro", sans-serif;
+  --body-2xs-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --body-2xs-black-font-family: "avenir-lt-pro", sans-serif;
+  --label-xl-roman-font-family: "avenir-lt-pro", sans-serif;
+  --label-xl-medium-font-family: "avenir-lt-pro", sans-serif;
+  --label-xl-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --label-xl-black-font-family: "avenir-lt-pro", sans-serif;
+  --label-lg-roman-font-family: "avenir-lt-pro", sans-serif;
+  --label-lg-medium-font-family: "avenir-lt-pro", sans-serif;
+  --label-lg-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --label-lg-black-font-family: "avenir-lt-pro", sans-serif;
+  --label-md-roman-font-family: "avenir-lt-pro", sans-serif;
+  --label-md-medium-font-family: "avenir-lt-pro", sans-serif;
+  --label-md-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --label-md-black-font-family: "avenir-lt-pro", sans-serif;
+  --label-sm-roman-font-family: "avenir-lt-pro", sans-serif;
+  --label-sm-medium-font-family: "avenir-lt-pro", sans-serif;
+  --label-sm-heavy-font-family: "avenir-lt-pro", sans-serif;
+  --label-sm-black-font-family: "avenir-lt-pro", sans-serif;
+  --title-lg-avenir-black-font-weight: 800;
+  --title-md-avenir-black-font-weight: 800;
+  --title-sm-avenir-black-font-weight: 800;
+  --title-xs-avenir-black-font-weight: 800;
+  --title-2xs-avenir-black-font-weight: 800;
+  --body-lg-black-font-weight: 800;
+  --body-md-black-font-weight: 800;
+  --body-sm-black-font-weight: 800;
+  --body-xs-black-font-weight: 800;
+  --body-2xs-black-font-weight: 800;
+  --label-xl-black-font-weight: 800;
+  --label-lg-black-font-weight: 800;
+  --label-md-black-font-weight: 800;
+  --label-sm-black-font-weight: 800;
+}

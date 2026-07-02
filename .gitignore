@@ -1,0 +1,6 @@
+node_modules
+
+# Web docs app build output & local artifacts
+web/dist
+web/tsconfig.tsbuildinfo
+web/.shots
